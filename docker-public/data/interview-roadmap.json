@@ -1,0 +1,221 @@
+{
+  "full_path": [
+    "C01",
+    "C02",
+    "C03",
+    "C04",
+    "C05",
+    "C06",
+    "C07",
+    "C08"
+  ],
+  "quick_demo_path": [
+    "C01",
+    "C02",
+    "C03"
+  ],
+  "intro_hi": "नमस्ते। यह स्थानीय अभ्यास है।",
+  "intro_en": "Hello. This is a local practice session.",
+  "checkpoints": [
+    {
+      "id": "C01",
+      "title": "Practice checkpoint 1",
+      "clip": {
+        "start_s": 0,
+        "end_s": 1,
+        "focus_s": 0,
+        "object_id": "example"
+      },
+      "question": {
+        "en-IN": "What did you observe, and what remains uncertain?",
+        "hi-IN": "आपने क्या देखा और क्या अभी स्पष्ट नहीं है?"
+      },
+      "required_fields": [
+        "reported_explanation"
+      ],
+      "evidence_ids": [],
+      "knowledge_ids": [],
+      "followup_examples_hi": [
+        "आपके जवाब का आधार क्या है?"
+      ],
+      "maximum_followups": 2,
+      "allow_skip": true,
+      "confirmation_required": true
+    },
+    {
+      "id": "C02",
+      "title": "Practice checkpoint 2",
+      "clip": {
+        "start_s": 0,
+        "end_s": 1,
+        "focus_s": 0,
+        "object_id": "example"
+      },
+      "question": {
+        "en-IN": "What did you observe, and what remains uncertain?",
+        "hi-IN": "आपने क्या देखा और क्या अभी स्पष्ट नहीं है?"
+      },
+      "required_fields": [
+        "reported_explanation"
+      ],
+      "evidence_ids": [],
+      "knowledge_ids": [],
+      "followup_examples_hi": [
+        "आपके जवाब का आधार क्या है?"
+      ],
+      "maximum_followups": 2,
+      "allow_skip": true,
+      "confirmation_required": true
+    },
+    {
+      "id": "C03",
+      "title": "Practice checkpoint 3",
+      "clip": {
+        "start_s": 0,
+        "end_s": 1,
+        "focus_s": 0,
+        "object_id": "example"
+      },
+      "question": {
+        "en-IN": "What did you observe, and what remains uncertain?",
+        "hi-IN": "आपने क्या देखा और क्या अभी स्पष्ट नहीं है?"
+      },
+      "required_fields": [
+        "reported_explanation"
+      ],
+      "evidence_ids": [],
+      "knowledge_ids": [],
+      "followup_examples_hi": [
+        "आपके जवाब का आधार क्या है?"
+      ],
+      "maximum_followups": 2,
+      "allow_skip": true,
+      "confirmation_required": true
+    },
+    {
+      "id": "C04",
+      "title": "Practice checkpoint 4",
+      "clip": {
+        "start_s": 0,
+        "end_s": 1,
+        "focus_s": 0,
+        "object_id": "example"
+      },
+      "question": {
+        "en-IN": "What did you observe, and what remains uncertain?",
+        "hi-IN": "आपने क्या देखा और क्या अभी स्पष्ट नहीं है?"
+      },
+      "required_fields": [
+        "reported_explanation"
+      ],
+      "evidence_ids": [],
+      "knowledge_ids": [],
+      "followup_examples_hi": [
+        "आपके जवाब का आधार क्या है?"
+      ],
+      "maximum_followups": 2,
+      "allow_skip": true,
+      "confirmation_required": true
+    },
+    {
+      "id": "C05",
+      "title": "Practice checkpoint 5",
+      "clip": {
+        "start_s": 0,
+        "end_s": 1,
+        "focus_s": 0,
+        "object_id": "example"
+      },
+      "question": {
+        "en-IN": "What did you observe, and what remains uncertain?",
+        "hi-IN": "आपने क्या देखा और क्या अभी स्पष्ट नहीं है?"
+      },
+      "required_fields": [
+        "reported_explanation"
+      ],
+      "evidence_ids": [],
+      "knowledge_ids": [],
+      "followup_examples_hi": [
+        "आपके जवाब का आधार क्या है?"
+      ],
+      "maximum_followups": 2,
+      "allow_skip": true,
+      "confirmation_required": true
+    },
+    {
+      "id": "C06",
+      "title": "Practice checkpoint 6",
+      "clip": {
+        "start_s": 0,
+        "end_s": 1,
+        "focus_s": 0,
+        "object_id": "example"
+      },
+      "question": {
+        "en-IN": "What did you observe, and what remains uncertain?",
+        "hi-IN": "आपने क्या देखा और क्या अभी स्पष्ट नहीं है?"
+      },
+      "required_fields": [
+        "reported_explanation"
+      ],
+      "evidence_ids": [],
+      "knowledge_ids": [],
+      "followup_examples_hi": [
+        "आपके जवाब का आधार क्या है?"
+      ],
+      "maximum_followups": 2,
+      "allow_skip": true,
+      "confirmation_required": true
+    },
+    {
+      "id": "C07",
+      "title": "Practice checkpoint 7",
+      "clip": {
+        "start_s": 0,
+        "end_s": 1,
+        "focus_s": 0,
+        "object_id": "example"
+      },
+      "question": {
+        "en-IN": "What did you observe, and what remains uncertain?",
+        "hi-IN": "आपने क्या देखा और क्या अभी स्पष्ट नहीं है?"
+      },
+      "required_fields": [
+        "reported_explanation"
+      ],
+      "evidence_ids": [],
+      "knowledge_ids": [],
+      "followup_examples_hi": [
+        "आपके जवाब का आधार क्या है?"
+      ],
+      "maximum_followups": 2,
+      "allow_skip": true,
+      "confirmation_required": true
+    },
+    {
+      "id": "C08",
+      "title": "Practice checkpoint 8",
+      "clip": {
+        "start_s": 0,
+        "end_s": 1,
+        "focus_s": 0,
+        "object_id": "example"
+      },
+      "question": {
+        "en-IN": "What did you observe, and what remains uncertain?",
+        "hi-IN": "आपने क्या देखा और क्या अभी स्पष्ट नहीं है?"
+      },
+      "required_fields": [
+        "reported_explanation"
+      ],
+      "evidence_ids": [],
+      "knowledge_ids": [],
+      "followup_examples_hi": [
+        "आपके जवाब का आधार क्या है?"
+      ],
+      "maximum_followups": 2,
+      "allow_skip": true,
+      "confirmation_required": true
+    }
+  ]
+}

@@ -1,0 +1,261 @@
+[
+  {
+    "id": "motor_body",
+    "label_en": "Motor body",
+    "aliases": [
+      "मोटर",
+      "motor",
+      "body"
+    ],
+    "visual_notes": "blue finned housing",
+    "segment_ids": [
+      "s01",
+      "s12"
+    ]
+  },
+  {
+    "id": "pump_housing",
+    "label_en": "Pump housing",
+    "aliases": [
+      "पंप",
+      "pump",
+      "casing"
+    ],
+    "visual_notes": "blue rounded housing",
+    "segment_ids": [
+      "s01",
+      "s14"
+    ]
+  },
+  {
+    "id": "fan_cover",
+    "label_en": "Cooling fan cover",
+    "aliases": [
+      "फैन कवर",
+      "लाल कैप",
+      "fan cover"
+    ],
+    "visual_notes": "red ventilated cover",
+    "segment_ids": [
+      "s10"
+    ]
+  },
+  {
+    "id": "cooling_fan",
+    "label_en": "Cooling fan",
+    "aliases": [
+      "पंखड़ी",
+      "पंखा",
+      "fan"
+    ],
+    "visual_notes": "pale blades; not impeller",
+    "segment_ids": [
+      "s10",
+      "s11",
+      "s13",
+      "s15",
+      "s17",
+      "s20"
+    ]
+  },
+  {
+    "id": "shaft",
+    "label_en": "Shaft",
+    "aliases": [
+      "शाफ्ट",
+      "shaft"
+    ],
+    "visual_notes": "rotation inferred from fan; shaft not independently tracked",
+    "segment_ids": [
+      "s11",
+      "s13"
+    ]
+  },
+  {
+    "id": "capacitor",
+    "label_en": "Run capacitor",
+    "aliases": [
+      "कैपेसिटर",
+      "capacitor",
+      "condenser"
+    ],
+    "visual_notes": "cylindrical component near handle",
+    "segment_ids": [
+      "s12",
+      "s15",
+      "s16",
+      "s17"
+    ]
+  },
+  {
+    "id": "capacitor_terminal",
+    "label_en": "Capacitor terminal / wire",
+    "aliases": [
+      "वायर",
+      "कनेक्शन",
+      "terminal",
+      "wire"
+    ],
+    "visual_notes": "wire ends near red cover",
+    "segment_ids": [
+      "s16"
+    ]
+  },
+  {
+    "id": "clamp_meter",
+    "label_en": "Clamp meter",
+    "aliases": [
+      "क्लैंप मीटर",
+      "मीटर",
+      "clamp meter"
+    ],
+    "visual_notes": "red jaws; display",
+    "segment_ids": [
+      "s02",
+      "s03",
+      "s25",
+      "s26",
+      "s27"
+    ]
+  },
+  {
+    "id": "ring_spanner",
+    "label_en": "Ring spanner",
+    "aliases": [
+      "पाना",
+      "spanner",
+      "रिंग स्पैनर"
+    ],
+    "visual_notes": "metal ring-end hand tool",
+    "segment_ids": [
+      "s07",
+      "s23"
+    ]
+  },
+  {
+    "id": "screwdriver",
+    "label_en": "Screwdriver",
+    "aliases": [
+      "पेचकस",
+      "screwdriver"
+    ],
+    "visual_notes": "cover fastener hand tool",
+    "segment_ids": [
+      "s10"
+    ]
+  },
+  {
+    "id": "pipework",
+    "label_en": "Pipework / flanges",
+    "aliases": [
+      "पाइप",
+      "इनलेट",
+      "आउटलेट",
+      "inlet",
+      "outlet",
+      "flange"
+    ],
+    "visual_notes": "two white pipes and flanges; exact ports need verification",
+    "segment_ids": [
+      "s06",
+      "s22",
+      "s23"
+    ]
+  },
+  {
+    "id": "flange_gasket",
+    "label_en": "Flange gasket",
+    "aliases": [
+      "गैस्केट",
+      "सील",
+      "gasket"
+    ],
+    "visual_notes": "dark circular sealing pieces",
+    "segment_ids": [
+      "s22"
+    ]
+  },
+  {
+    "id": "mechanical_seal",
+    "label_en": "Mechanical shaft seal",
+    "aliases": [
+      "मैकेनिकल सील",
+      "seal",
+      "सेल"
+    ],
+    "visual_notes": "discussed, not independently exposed",
+    "segment_ids": [
+      "s14",
+      "s19"
+    ]
+  },
+  {
+    "id": "impeller",
+    "label_en": "Internal impeller",
+    "aliases": [
+      "इम्पेलर",
+      "एम्पुलर",
+      "impeller"
+    ],
+    "visual_notes": "not clearly exposed; discussed",
+    "segment_ids": [
+      "s11",
+      "s13"
+    ]
+  },
+  {
+    "id": "bearing",
+    "label_en": "Bearing",
+    "aliases": [
+      "बेरिंग",
+      "bearing"
+    ],
+    "visual_notes": "discussed; internal condition not visible",
+    "segment_ids": [
+      "s19"
+    ]
+  },
+  {
+    "id": "spray_can",
+    "label_en": "Aerosol spray",
+    "aliases": [
+      "स्प्रे",
+      "चेन स्प्रे",
+      "chain spray"
+    ],
+    "visual_notes": "aerosol can; compatibility unknown",
+    "segment_ids": [
+      "s18",
+      "s19",
+      "s24"
+    ]
+  },
+  {
+    "id": "nameplate",
+    "label_en": "Motor nameplate",
+    "aliases": [
+      "नेमप्लेट",
+      "रेटिंग",
+      "nameplate",
+      "rating"
+    ],
+    "visual_notes": "black/silver rating plate",
+    "segment_ids": [
+      "s09"
+    ]
+  },
+  {
+    "id": "power_strip",
+    "label_en": "Power strip",
+    "aliases": [
+      "पावर स्ट्रिप",
+      "switch",
+      "socket"
+    ],
+    "visual_notes": "white strip with red illuminated switch",
+    "segment_ids": [
+      "s15",
+      "s17"
+    ]
+  }
+]

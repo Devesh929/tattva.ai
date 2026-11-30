@@ -1,0 +1,87 @@
+{
+  "version": "1.0",
+  "mode": "scripted_demo_cues",
+  "source_video": {
+    "filename": "▶️ Domestic water pump repair करके 500₹ par रिपेर कमाओ electric house wiring motor ripening.mp4",
+    "sha256": "f6d75970108ddb2edff450aef09d12f82a65f201c5a217411e8c019f1606c8f7",
+    "duration_s": 577.2,
+    "initial_start_s": 292,
+    "initial_stop_s": 324,
+    "label": "Recorded camera simulation — not live feed"
+  },
+  "language": "hi-IN",
+  "tts": {
+    "provider": "Sarvam",
+    "model": "bulbul:v4-flash",
+    "speaker": "kavya_hi_conversational",
+    "pace": 1.0,
+    "audio_codec": "wav"
+  },
+  "cues": [
+    {
+      "key": "A",
+      "id": "pump-A",
+      "start_s": 310,
+      "focus_s": 321,
+      "end_s": 324,
+      "question_hi": "मोटर को बिजली मिल रही थी, फिर भी वह अपने आप चालू नहीं हो रही थी। इस लक्षण से आपको कैपेसिटर के सर्किट पर शक क्यों हुआ?",
+      "question_en": "The motor was receiving power but did not self-start. Why did this symptom lead you to suspect the capacitor circuit?",
+      "audio_path": "mobile/audio/A.wav",
+      "reference_segment_ids": [
+        "s15",
+        "s16"
+      ],
+      "target_fields": [
+        "reported_symptom",
+        "diagnostic_hypothesis",
+        "basis"
+      ],
+      "answer_status": "illustrative_rehearsal_not_original_worker",
+      "next_clip": "B",
+      "review_note": "Do not treat energized manual starting as safe; no confirmed root cause at this point."
+    },
+    {
+      "key": "B",
+      "id": "pump-B",
+      "start_s": 324,
+      "focus_s": 331,
+      "end_s": 348,
+      "question_hi": "आपने कैपेसिटर के पास वायर का कनेक्शन देखा। आपको कैसे पता चला कि समस्या वायर के कनेक्शन में थी, कैपेसिटर के अंदर नहीं?",
+      "question_en": "You inspected the capacitor wire connection. How did you distinguish a connection fault from an internal capacitor fault?",
+      "audio_path": "mobile/audio/B.wav",
+      "reference_segment_ids": [
+        "s16"
+      ],
+      "target_fields": [
+        "electrical_finding",
+        "component_condition",
+        "diagnostic_evidence"
+      ],
+      "answer_status": "illustrative_rehearsal_not_original_worker",
+      "next_clip": "C",
+      "review_note": "Narration reports loose/disconnected wire, not a capacitor replacement or independent capacitance measurement."
+    },
+    {
+      "key": "C",
+      "id": "pump-C",
+      "start_s": 522,
+      "focus_s": 527,
+      "end_s": 535,
+      "question_hi": "कनेक्शन ठीक करने के बाद मीटर लगभग तीन दशमलव तीन एम्पियर दिखा रहा है। मोटर की नेमप्लेट रेटिंग से इसकी तुलना करके बताइए कि कौन सी जाँच अभी बाकी है?",
+      "question_en": "After the connection was restored, the meter shows about 3.3 A. Comparing this with the nameplate rating, what checks still remain?",
+      "audio_path": "mobile/audio/C.wav",
+      "reference_segment_ids": [
+        "s26"
+      ],
+      "target_fields": [
+        "reported_outcome",
+        "observed_current",
+        "rated_current",
+        "remaining_checks"
+      ],
+      "answer_status": "illustrative_rehearsal_not_original_worker",
+      "next_clip": null,
+      "review_note": "3.3 A is a sample observed current, not proof of safe or complete recovery."
+    }
+  ]
+}

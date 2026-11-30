@@ -1,0 +1,478 @@
+{
+  "schema_version": "1.0",
+  "project": "Tattva AI",
+  "source": {
+    "youtube_id": "1_pXGtFnVpI",
+    "duration_seconds": 577.2,
+    "fps": 30,
+    "frame_count": 17316,
+    "width": 640,
+    "height": 360,
+    "rights": "Unverified; demo analysis only; do not redistribute or license without authorization."
+  },
+  "method": "Representative frames sampled every 5 seconds with additional targeted frame inspection; transcript supplied by user, not independently transcribed. Segment boundaries approximate. No expert confirmation.",
+  "equipment": {
+    "manufacturer": "Crompton Greaves Ltd.",
+    "type": "self priming monoset pump",
+    "model": "FLOMAX-II",
+    "power_kw": 0.37,
+    "power_hp": 0.5,
+    "rated_voltage_v": 220,
+    "voltage_tolerance_pct": 6,
+    "speed_rpm": 2780,
+    "rated_current_a": 4.5,
+    "run_capacitor_uf": 15,
+    "run_capacitor_voltage_v": 440,
+    "size_mm": [
+      25,
+      25
+    ],
+    "duty": "S1",
+    "head_m": [
+      6,
+      30
+    ],
+    "discharge_lph": [
+      3000,
+      500
+    ],
+    "insulation": "B",
+    "phase": 1,
+    "frequency_hz": 50,
+    "source": "visible nameplate at 150-155 seconds"
+  },
+  "segments": [
+    {
+      "id": "s01",
+      "start_s": 0,
+      "end_s": 7,
+      "event": "fault_intro",
+      "visual_observation": "Installed blue pump, two white pipes, corrosion around fittings.",
+      "narration_summary": "Introduces malfunctioning water pump.",
+      "limitations": "Cause not established.",
+      "worker_confirmed": false,
+      "reviewer_approved": false
+    },
+    {
+      "id": "s02",
+      "start_s": 7,
+      "end_s": 14,
+      "event": "meter_setup",
+      "visual_observation": "Red-jaw digital clamp meter brought beside pump; display near zero before test.",
+      "narration_summary": "Describes connecting clamp meter and switching on.",
+      "limitations": "Conductor arrangement and supply conditions not verified.",
+      "worker_confirmed": false,
+      "reviewer_approved": false
+    },
+    {
+      "id": "s03",
+      "start_s": 14,
+      "end_s": 41,
+      "event": "failed_start",
+      "visual_observation": "Clamp display changes; 8.8 at 00:20, 7.6 at 00:28, 8.5 at 00:30; near-zero intervals visible.",
+      "narration_summary": "Reports abnormal sound, no rotation and overload/jam hypothesis.",
+      "limitations": "Shaft hidden; current does not identify cause alone.",
+      "worker_confirmed": false,
+      "reviewer_approved": false
+    },
+    {
+      "id": "s04",
+      "start_s": 41,
+      "end_s": 47,
+      "event": "promotion",
+      "visual_observation": "Cut to presenter in pink shirt.",
+      "narration_summary": "Channel subscription prompt.",
+      "limitations": "Exclude from technical action dataset.",
+      "worker_confirmed": false,
+      "reviewer_approved": false
+    },
+    {
+      "id": "s05",
+      "start_s": 47,
+      "end_s": 55,
+      "event": "electrical_disconnect",
+      "visual_observation": "Wall switch/socket and loose wiring shown.",
+      "narration_summary": "Reports disconnecting electrical connection.",
+      "limitations": "Safe isolation not visually established.",
+      "worker_confirmed": false,
+      "reviewer_approved": false
+    },
+    {
+      "id": "s06",
+      "start_s": 55,
+      "end_s": 65,
+      "event": "pipe_identification",
+      "visual_observation": "Camera pans across white pipework and corroded flanges.",
+      "narration_summary": "Identifies water inlet and outlet.",
+      "limitations": "Exact flow direction should be verified from equipment markings.",
+      "worker_confirmed": false,
+      "reviewer_approved": false
+    },
+    {
+      "id": "s07",
+      "start_s": 65,
+      "end_s": 102,
+      "event": "fastener_removal",
+      "visual_observation": "Ring spanner applied to rusted flange fasteners.",
+      "narration_summary": "Explains seized screws and discusses alternative removal methods.",
+      "limitations": "Alternatives narrated, not all demonstrated; safety review.",
+      "worker_confirmed": false,
+      "reviewer_approved": false
+    },
+    {
+      "id": "s08",
+      "start_s": 102,
+      "end_s": 145,
+      "event": "pump_removal",
+      "visual_observation": "Hands work around flanges, lift pump; by 02:20 technician seated with detached pump.",
+      "narration_summary": "Reports removing motor/pump assembly for investigation.",
+      "limitations": "Edited sequence, no continuous removal proof.",
+      "worker_confirmed": false,
+      "reviewer_approved": false
+    },
+    {
+      "id": "s09",
+      "start_s": 145,
+      "end_s": 160,
+      "event": "nameplate",
+      "visual_observation": "Detached pipes and clear pump nameplate close-up.",
+      "narration_summary": "Narrates power, voltage, speed and pipe size.",
+      "limitations": "Frame corrects RPM; transcribe plate separately.",
+      "worker_confirmed": false,
+      "reviewer_approved": false
+    },
+    {
+      "id": "s10",
+      "start_s": 160,
+      "end_s": 198,
+      "event": "fan_cover_removal",
+      "visual_observation": "Technician loosens and lifts red ventilated rear cover, exposing pale fan.",
+      "narration_summary": "Explains access to rotate/check fan and shaft.",
+      "limitations": "Isolation not established by frames.",
+      "worker_confirmed": false,
+      "reviewer_approved": false
+    },
+    {
+      "id": "s11",
+      "start_s": 198,
+      "end_s": 209,
+      "event": "manual_rotation_floor",
+      "visual_observation": "Hands manipulate exposed fan while pump is on floor.",
+      "narration_summary": "Reports intermittent resistance; suspects impeller obstruction.",
+      "limitations": "No internal impeller or debris shown.",
+      "worker_confirmed": false,
+      "reviewer_approved": false
+    },
+    {
+      "id": "s12",
+      "start_s": 209,
+      "end_s": 242,
+      "event": "bench_component_identification",
+      "visual_observation": "Cut to worn wooden bench; technician rotates assembly and points at cylindrical capacitor and pump ends.",
+      "narration_summary": "Identifies capacitor and pump connections.",
+      "limitations": "Component role reported; exact wiring topology not established.",
+      "worker_confirmed": false,
+      "reviewer_approved": false
+    },
+    {
+      "id": "s13",
+      "start_s": 242,
+      "end_s": 273,
+      "event": "manual_rotation_bench",
+      "visual_observation": "Close-up of exposed fan being pushed/held; fan position changes between frames.",
+      "narration_summary": "Reports fan/shaft sometimes stops, attributes it to debris.",
+      "limitations": "Resistance not quantifiable visually; debris not shown.",
+      "worker_confirmed": false,
+      "reviewer_approved": false
+    },
+    {
+      "id": "s14",
+      "start_s": 273,
+      "end_s": 294,
+      "event": "seal_area",
+      "visual_observation": "Camera close-up of corroded gap between motor body and pump housing.",
+      "narration_summary": "Discusses potential mechanical seal leakage.",
+      "limitations": "No active leak or specific seal condition verified.",
+      "worker_confirmed": false,
+      "reviewer_approved": false
+    },
+    {
+      "id": "s15",
+      "start_s": 294,
+      "end_s": 321,
+      "event": "powered_start_test",
+      "visual_observation": "Exposed fan, loose conductors and switched power strip shown; fan blurred at 05:10 and stationary at 05:15.",
+      "narration_summary": "Reports manual assistance and suspects capacitor circuit.",
+      "limitations": "Hazardous demonstration, not recommended procedure; no diagnostic certainty from footage alone.",
+      "worker_confirmed": false,
+      "reviewer_approved": false
+    },
+    {
+      "id": "s16",
+      "start_s": 321,
+      "end_s": 350,
+      "event": "capacitor_connection",
+      "visual_observation": "Hands open red capacitor terminal cover and handle exposed wire ends at capacitor terminals.",
+      "narration_summary": "Reports finding disconnected wire and reconnecting it.",
+      "limitations": "Exact electrical joint quality and capacitor health unverified.",
+      "worker_confirmed": false,
+      "reviewer_approved": false
+    },
+    {
+      "id": "s17",
+      "start_s": 350,
+      "end_s": 378,
+      "event": "post_connection_test",
+      "visual_observation": "Fan stationary at 05:50, motion blur at 05:55, stationary at 06:00, blur at 06:05/06:15.",
+      "narration_summary": "Reports motor now starts and attributes fault to broken wire.",
+      "limitations": "Edited tests; no capacitance measurement shown; electrical safety flag.",
+      "worker_confirmed": false,
+      "reviewer_approved": false
+    },
+    {
+      "id": "s18",
+      "start_s": 378,
+      "end_s": 389,
+      "event": "residual_resistance",
+      "visual_observation": "Pump remains on bench; spray can introduced.",
+      "narration_summary": "Reports residual mechanical resistance.",
+      "limitations": "No quantified friction.",
+      "worker_confirmed": false,
+      "reviewer_approved": false
+    },
+    {
+      "id": "s19",
+      "start_s": 389,
+      "end_s": 408,
+      "event": "spray_application",
+      "visual_observation": "Aerosol can aimed at pump/motor gap and pump opening; assembly repositioned.",
+      "narration_summary": "Reports using vehicle chain spray near seal/head/bearing.",
+      "limitations": "Compatibility and exact deposition not established; not validated repair advice.",
+      "worker_confirmed": false,
+      "reviewer_approved": false
+    },
+    {
+      "id": "s20",
+      "start_s": 408,
+      "end_s": 429,
+      "event": "post_spray_test",
+      "visual_observation": "Exposed fan visibly blurred at 06:50/06:55, technician beside motor at 07:00.",
+      "narration_summary": "Reports smoother running, mentions debris.",
+      "limitations": "Debris removal and durability not demonstrated; safety flag.",
+      "worker_confirmed": false,
+      "reviewer_approved": false
+    },
+    {
+      "id": "s21",
+      "start_s": 429,
+      "end_s": 443,
+      "event": "reinstall_decision",
+      "visual_observation": "Pump carried by red handle toward installation location.",
+      "narration_summary": "Says household urgently needs water and skips showing complete cleaning.",
+      "limitations": "Reason known from narration, not visible alone.",
+      "worker_confirmed": false,
+      "reviewer_approved": false
+    },
+    {
+      "id": "s22",
+      "start_s": 443,
+      "end_s": 465,
+      "event": "gasket_preparation",
+      "visual_observation": "Hands position dark circular flange sealing pieces; white residue visible around ports.",
+      "narration_summary": "Reports setting seals and using spray.",
+      "limitations": "Distinguish pipe flange gaskets from internal mechanical shaft seal.",
+      "worker_confirmed": false,
+      "reviewer_approved": false
+    },
+    {
+      "id": "s23",
+      "start_s": 465,
+      "end_s": 485,
+      "event": "pump_reinstallation",
+      "visual_observation": "Pump placed beneath white pipes; spanner applied to flange fasteners.",
+      "narration_summary": "Reports reinstallation in confined space.",
+      "limitations": "Torque, sealing and wiring compliance not verified.",
+      "worker_confirmed": false,
+      "reviewer_approved": false
+    },
+    {
+      "id": "s24",
+      "start_s": 485,
+      "end_s": 500,
+      "event": "fastener_treatment",
+      "visual_observation": "Green aerosol can shown near installed fittings.",
+      "narration_summary": "Suggests spray/oil to prevent corrosion.",
+      "limitations": "Absolute no-rust claim not established.",
+      "worker_confirmed": false,
+      "reviewer_approved": false
+    },
+    {
+      "id": "s25",
+      "start_s": 500,
+      "end_s": 522,
+      "event": "post_repair_initial_current",
+      "visual_observation": "Clamp meter placed next to reinstalled pump; display 1.7 at 08:25.",
+      "narration_summary": "Reports pump running before water reaches destination.",
+      "limitations": "Water delivery not visible.",
+      "worker_confirmed": false,
+      "reviewer_approved": false
+    },
+    {
+      "id": "s26",
+      "start_s": 522,
+      "end_s": 535,
+      "event": "post_repair_load",
+      "visual_observation": "Display rises to 3.3 at 08:47 and 3.4 at 08:50.",
+      "narration_summary": "Reports water reaches upper destination and current rises.",
+      "limitations": "Flow and pressure not independently measured.",
+      "worker_confirmed": false,
+      "reviewer_approved": false
+    },
+    {
+      "id": "s27",
+      "start_s": 535,
+      "end_s": 568,
+      "event": "supply_voltage_discussion",
+      "visual_observation": "Edited labels 180 V, 150 V, 220 V appear over current meter; fire graphic later appears.",
+      "narration_summary": "Reports household voltage falling around 160 V and recommends stabilizer.",
+      "limitations": "Voltage labels are editorial, not independent voltmeter evidence; fire graphic not actual fire.",
+      "worker_confirmed": false,
+      "reviewer_approved": false
+    },
+    {
+      "id": "s28",
+      "start_s": 568,
+      "end_s": 577.2,
+      "event": "closing",
+      "visual_observation": "Cut to presenter in pink shirt.",
+      "narration_summary": "Closing/channel promotion.",
+      "limitations": "Exclude from technical action dataset.",
+      "worker_confirmed": false,
+      "reviewer_approved": false
+    }
+  ],
+  "measurements": [
+    {
+      "time_s": 20,
+      "current_display_a": 8.8,
+      "voltage_editor_overlay_v": null,
+      "voltage_meter_verified": false,
+      "source": "sampled video frame"
+    },
+    {
+      "time_s": 28,
+      "current_display_a": 7.6,
+      "voltage_editor_overlay_v": null,
+      "voltage_meter_verified": false,
+      "source": "sampled video frame"
+    },
+    {
+      "time_s": 30,
+      "current_display_a": 8.5,
+      "voltage_editor_overlay_v": null,
+      "voltage_meter_verified": false,
+      "source": "sampled video frame"
+    },
+    {
+      "time_s": 505,
+      "current_display_a": 1.7,
+      "voltage_editor_overlay_v": null,
+      "voltage_meter_verified": false,
+      "source": "sampled video frame"
+    },
+    {
+      "time_s": 527,
+      "current_display_a": 3.3,
+      "voltage_editor_overlay_v": null,
+      "voltage_meter_verified": false,
+      "source": "sampled video frame"
+    },
+    {
+      "time_s": 530,
+      "current_display_a": 3.4,
+      "voltage_editor_overlay_v": null,
+      "voltage_meter_verified": false,
+      "source": "sampled video frame"
+    },
+    {
+      "time_s": 540,
+      "current_display_a": 4.2,
+      "voltage_editor_overlay_v": 180,
+      "voltage_meter_verified": false,
+      "source": "sampled video frame"
+    },
+    {
+      "time_s": 545,
+      "current_display_a": 5.5,
+      "voltage_editor_overlay_v": 150,
+      "voltage_meter_verified": false,
+      "source": "sampled video frame"
+    },
+    {
+      "time_s": 550,
+      "current_display_a": 5.5,
+      "voltage_editor_overlay_v": 150,
+      "voltage_meter_verified": false,
+      "source": "sampled video frame"
+    },
+    {
+      "time_s": 565,
+      "current_display_a": 3.8,
+      "voltage_editor_overlay_v": 220,
+      "voltage_meter_verified": false,
+      "source": "sampled video frame"
+    }
+  ],
+  "interview_checkpoints": [
+    {
+      "time_s": 20,
+      "question_hi": "मीटर पर 8.8 एम्पियर दिख रहा है। इस मोटर की रेटेड करंट कितनी है, और आपने ओवरलोड कैसे पहचाना?",
+      "existing_evidence": "Rated current 4.5 A from nameplate; high current and failed start reported.",
+      "unresolved": "Cause of high current and concurrent voltage."
+    },
+    {
+      "time_s": 150,
+      "question_hi": "नेमप्लेट पर कैपेसिटर की रेटिंग क्या लिखी है?",
+      "existing_evidence": "15 µF / 440 V; 2780 RPM; 4.5 A.",
+      "unresolved": "Actual installed capacitor rating/condition."
+    },
+    {
+      "time_s": 250,
+      "question_hi": "आपको रुकावट का शक क्यों हुआ? क्या कचरा वास्तव में दिखाई दिया था?",
+      "existing_evidence": "Intermittent rotation resistance reported; debris not shown.",
+      "unresolved": "Direct evidence of obstruction."
+    },
+    {
+      "time_s": 331,
+      "question_hi": "कैपेसिटर खुद खराब था या उसका कनेक्शन टूटा था? आपने दोनों में फर्क कैसे किया?",
+      "existing_evidence": "Disconnected wire reported; fan rotates after reconnection.",
+      "unresolved": "Independent capacitor measurement not shown."
+    },
+    {
+      "time_s": 370,
+      "question_hi": "कनेक्शन ठीक होने के बाद कौन सी समस्या अभी भी बाकी थी?",
+      "existing_evidence": "Residual mechanical resistance reported.",
+      "unresolved": "Mechanical root cause not established."
+    },
+    {
+      "time_s": 430,
+      "question_hi": "पूरी सफाई किए बिना वापस लगाने का फैसला क्यों किया?",
+      "existing_evidence": "Urgent household water need reported.",
+      "unresolved": "Whether cleaning was done off camera and long-term outcome."
+    },
+    {
+      "time_s": 527,
+      "question_hi": "मरम्मत के बाद मोटर की स्थिति का आकलन किन संकेतों से किया?",
+      "existing_evidence": "3.3 A shown; successful operation and water delivery reported.",
+      "unresolved": "Actual flow, voltage, pressure and long-term performance."
+    },
+    {
+      "time_s": 545,
+      "question_hi": "स्क्रीन पर 150 वोल्ट लिखा है। क्या वोल्टेज अलग मीटर से मापा गया था?",
+      "existing_evidence": "150 V editor overlay; 5.5 A visible.",
+      "unresolved": "Independent voltage evidence."
+    }
+  ],
+  "safety_notice": "Source shows exposed electrical conductors and an unguarded rotating fan; record as safety-review evidence, not instructional guidance.",
+  "annotation_policy": "Separate observed video, source narration, edited overlays, AI inference, demo participant response, and independent technical review."
+}

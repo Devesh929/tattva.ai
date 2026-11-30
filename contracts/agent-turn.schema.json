@@ -1,0 +1,192 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://tattva.example/schema/agent-turn-v1.json",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "language": {
+      "type": "string",
+      "maxLength": 20
+    },
+    "spoken_response": {
+      "type": "string",
+      "maxLength": 500
+    },
+    "claims": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "field": {
+            "type": "string",
+            "enum": [
+              "symptom",
+              "current_observation",
+              "rated_current",
+              "speed",
+              "capacitor_rating",
+              "inspection_purpose",
+              "mechanical_hypothesis",
+              "direct_evidence",
+              "electrical_finding",
+              "component_condition",
+              "basis",
+              "electrical_outcome",
+              "remaining_mechanical_issue",
+              "decision_constraint",
+              "unverified_work",
+              "post_repair_current",
+              "reported_outcome",
+              "limitations",
+              "overlay_distinction",
+              "voltage_uncertainty",
+              "reported_explanation",
+              "other"
+            ]
+          },
+          "value": {
+            "type": "string",
+            "maxLength": 600
+          },
+          "certainty": {
+            "type": "string",
+            "enum": [
+              "asserted",
+              "possible",
+              "unknown",
+              "negated"
+            ]
+          },
+          "comparison": {
+            "type": "string",
+            "enum": [
+              "consistent_with_source",
+              "potential_conflict",
+              "new_unverified",
+              "insufficient_detail",
+              "not_in_source"
+            ]
+          },
+          "evidence_ids": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "maxLength": 60
+            },
+            "maxItems": 8
+          },
+          "knowledge_ids": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "maxLength": 60
+            },
+            "maxItems": 8
+          },
+          "explanation": {
+            "type": "string",
+            "maxLength": 350
+          },
+          "safety_review_required": {
+            "type": "boolean"
+          }
+        },
+        "required": [
+          "field",
+          "value",
+          "certainty",
+          "comparison",
+          "evidence_ids",
+          "knowledge_ids",
+          "explanation",
+          "safety_review_required"
+        ]
+      },
+      "maxItems": 8
+    },
+    "missing_fields": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "enum": [
+          "symptom",
+          "current_observation",
+          "rated_current",
+          "speed",
+          "capacitor_rating",
+          "inspection_purpose",
+          "mechanical_hypothesis",
+          "direct_evidence",
+          "electrical_finding",
+          "component_condition",
+          "basis",
+          "electrical_outcome",
+          "remaining_mechanical_issue",
+          "decision_constraint",
+          "unverified_work",
+          "post_repair_current",
+          "reported_outcome",
+          "limitations",
+          "overlay_distinction",
+          "voltage_uncertainty",
+          "reported_explanation",
+          "other"
+        ]
+      },
+      "maxItems": 16
+    },
+    "followup_question": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "maxLength": 350
+    },
+    "next_action": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "type": {
+          "type": "string",
+          "enum": [
+            "stay_and_clarify",
+            "request_confirmation",
+            "advance_checkpoint",
+            "offer_skip",
+            "finish_interview"
+          ]
+        },
+        "checkpoint_id": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "enum": [
+            null,
+            "C01",
+            "C02",
+            "C03",
+            "C04",
+            "C05",
+            "C06",
+            "C07",
+            "C08"
+          ]
+        }
+      },
+      "required": [
+        "type",
+        "checkpoint_id"
+      ]
+    }
+  },
+  "required": [
+    "language",
+    "spoken_response",
+    "claims",
+    "missing_fields",
+    "followup_question",
+    "next_action"
+  ]
+}

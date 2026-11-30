@@ -1,0 +1,24 @@
+.env
+.env.*
+!.env.example
+private-reference/
+*.mp4
+node_modules/
+*.log
+
+# Local, potentially sensitive video indexing results
+/index-output/
+video_indexer/__pycache__/
+
+knowledge.sqlite3*
+index-output/
+android/.gradle/
+android/local.properties
+android/**/build/
+
+local-pipeline/
+
+__pycache__/
+*.pyc
+*.sqlite3
+*.sqlite3-*

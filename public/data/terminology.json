@@ -1,0 +1,79 @@
+{
+  "corrections": [
+    {
+      "raw": "अंपायर",
+      "normalized": "ampere / A",
+      "basis": "context and meter display"
+    },
+    {
+      "raw": "क्लैंप मी",
+      "normalized": "clamp meter",
+      "basis": "visible instrument"
+    },
+    {
+      "raw": "एम्पुलर",
+      "normalized": "impeller",
+      "basis": "context only"
+    },
+    {
+      "raw": "एम्बुलेंस",
+      "normalized": "possibly impeller",
+      "basis": "uncertain; do not normalize automatically"
+    },
+    {
+      "raw": "सेल",
+      "normalized": "seal",
+      "basis": "context; distinguish flange gasket"
+    },
+    {
+      "raw": "200780 आरपीएम",
+      "normalized": "2780 RPM",
+      "basis": "nameplate frame 150s"
+    },
+    {
+      "raw": "फाइटिंग",
+      "normalized": "fitting",
+      "basis": "context"
+    },
+    {
+      "raw": "ग्राम करके",
+      "normalized": "possibly heating",
+      "basis": "uncertain; preserve raw"
+    },
+    {
+      "raw": "आर्ट से 9",
+      "normalized": "8–9 A",
+      "basis": "narration context; meter samples differ"
+    }
+  ],
+  "stt_keyterms": [
+    "Crompton Greaves",
+    "FLOMAX-II",
+    "clamp meter",
+    "ampere",
+    "capacitor",
+    "microfarad",
+    "impeller",
+    "shaft",
+    "bearing",
+    "fan cover",
+    "mechanical seal",
+    "flange gasket",
+    "inlet",
+    "outlet",
+    "monoblock",
+    "ring spanner",
+    "nameplate",
+    "overload",
+    "voltage",
+    "current",
+    "220 volt",
+    "2780 RPM",
+    "4.5 ampere",
+    "15 microfarad",
+    "disconnected wire",
+    "mechanical obstruction",
+    "chain spray",
+    "stabilizer"
+  ]
+}

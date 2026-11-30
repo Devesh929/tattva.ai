@@ -1,0 +1,210 @@
+{
+  "nodes": [
+    {
+      "id": "n1",
+      "label": "Failed startup",
+      "type": "symptom",
+      "evidence_ids": [
+        "s03_n"
+      ]
+    },
+    {
+      "id": "n2",
+      "label": "High current",
+      "type": "measurement",
+      "evidence_ids": [
+        "meter_20",
+        "plate_150"
+      ]
+    },
+    {
+      "id": "n3",
+      "label": "Mechanical jamming",
+      "type": "hypothesis",
+      "evidence_ids": [
+        "s13_n"
+      ]
+    },
+    {
+      "id": "n4",
+      "label": "Capacitor circuit fault",
+      "type": "hypothesis",
+      "evidence_ids": [
+        "s15_n"
+      ]
+    },
+    {
+      "id": "n5",
+      "label": "Possible internal debris",
+      "type": "unverified_hypothesis",
+      "evidence_ids": [
+        "s13_n"
+      ]
+    },
+    {
+      "id": "n6",
+      "label": "Disconnected wire",
+      "type": "reported_finding",
+      "evidence_ids": [
+        "s16_n",
+        "s16_v"
+      ]
+    },
+    {
+      "id": "n7",
+      "label": "Connection restored",
+      "type": "reported_intervention",
+      "evidence_ids": [
+        "s16_n"
+      ]
+    },
+    {
+      "id": "n8",
+      "label": "Rotation after connection",
+      "type": "observed_and_reported_outcome",
+      "evidence_ids": [
+        "s17_v",
+        "s17_n"
+      ]
+    },
+    {
+      "id": "n9",
+      "label": "Residual resistance",
+      "type": "reported_symptom",
+      "evidence_ids": [
+        "s18_n"
+      ]
+    },
+    {
+      "id": "n10",
+      "label": "Spray intervention",
+      "type": "reported_intervention",
+      "evidence_ids": [
+        "s19_v",
+        "s19_n"
+      ]
+    },
+    {
+      "id": "n11",
+      "label": "Urgent household water need",
+      "type": "decision_context",
+      "evidence_ids": [
+        "s21_n"
+      ]
+    },
+    {
+      "id": "n12",
+      "label": "Reinstallation",
+      "type": "observed_action",
+      "evidence_ids": [
+        "s23_v"
+      ]
+    },
+    {
+      "id": "n13",
+      "label": "Reported water delivery",
+      "type": "reported_outcome",
+      "evidence_ids": [
+        "s26_n"
+      ]
+    },
+    {
+      "id": "n14",
+      "label": "3.3–3.4 A displayed",
+      "type": "measurement",
+      "evidence_ids": [
+        "meter_527",
+        "meter_530"
+      ]
+    },
+    {
+      "id": "n15",
+      "label": "Supply voltage concern",
+      "type": "unverified_environmental_factor",
+      "evidence_ids": [
+        "s27_n",
+        "overlay_545"
+      ]
+    },
+    {
+      "id": "n16",
+      "label": "Long-term outcome unknown",
+      "type": "open_issue",
+      "evidence_ids": [
+        "s26_n"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "source": "n1",
+      "target": "n3",
+      "relation": "prompted_hypothesis"
+    },
+    {
+      "source": "n2",
+      "target": "n3",
+      "relation": "consistent_with_not_proof"
+    },
+    {
+      "source": "n1",
+      "target": "n4",
+      "relation": "prompted_hypothesis"
+    },
+    {
+      "source": "n3",
+      "target": "n5",
+      "relation": "suspected_explanation"
+    },
+    {
+      "source": "n4",
+      "target": "n6",
+      "relation": "reported_finding"
+    },
+    {
+      "source": "n6",
+      "target": "n7",
+      "relation": "reported_response"
+    },
+    {
+      "source": "n7",
+      "target": "n8",
+      "relation": "preceded"
+    },
+    {
+      "source": "n8",
+      "target": "n9",
+      "relation": "coexists_with"
+    },
+    {
+      "source": "n9",
+      "target": "n10",
+      "relation": "motivated"
+    },
+    {
+      "source": "n11",
+      "target": "n12",
+      "relation": "motivated"
+    },
+    {
+      "source": "n12",
+      "target": "n13",
+      "relation": "preceded"
+    },
+    {
+      "source": "n13",
+      "target": "n14",
+      "relation": "associated_with"
+    },
+    {
+      "source": "n15",
+      "target": "n2",
+      "relation": "possible_contributor_not_proven"
+    },
+    {
+      "source": "n13",
+      "target": "n16",
+      "relation": "does_not_resolve"
+    }
+  ]
+}

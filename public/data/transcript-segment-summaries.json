@@ -1,0 +1,522 @@
+[
+  {
+    "id": "s01",
+    "start_s": 0,
+    "end_s": 7,
+    "normalized_summary_en": "Introduces malfunctioning water pump.",
+    "visual_summary_en": "Installed blue pump, two white pipes, corrosion around fittings.",
+    "raw_cue_ids": [
+      "T001",
+      "T002",
+      "T003"
+    ],
+    "limitations": "Cause not established.",
+    "excluded_from_technical_training": false
+  },
+  {
+    "id": "s02",
+    "start_s": 7,
+    "end_s": 14,
+    "normalized_summary_en": "Describes connecting clamp meter and switching on.",
+    "visual_summary_en": "Red-jaw digital clamp meter brought beside pump; display near zero before test.",
+    "raw_cue_ids": [
+      "T004",
+      "T005"
+    ],
+    "limitations": "Conductor arrangement and supply conditions not verified.",
+    "excluded_from_technical_training": false
+  },
+  {
+    "id": "s03",
+    "start_s": 14,
+    "end_s": 41,
+    "normalized_summary_en": "Reports abnormal sound, no rotation and overload/jam hypothesis.",
+    "visual_summary_en": "Clamp display changes; 8.8 at 00:20, 7.6 at 00:28, 8.5 at 00:30; near-zero intervals visible.",
+    "raw_cue_ids": [
+      "T006",
+      "T007",
+      "T008",
+      "T009",
+      "T010",
+      "T011",
+      "T012",
+      "T013",
+      "T014"
+    ],
+    "limitations": "Shaft hidden; current does not identify cause alone.",
+    "excluded_from_technical_training": false
+  },
+  {
+    "id": "s04",
+    "start_s": 41,
+    "end_s": 47,
+    "normalized_summary_en": "Channel subscription prompt.",
+    "visual_summary_en": "Cut to presenter in pink shirt.",
+    "raw_cue_ids": [
+      "T014",
+      "T015",
+      "T016"
+    ],
+    "limitations": "Exclude from technical action dataset.",
+    "excluded_from_technical_training": true
+  },
+  {
+    "id": "s05",
+    "start_s": 47,
+    "end_s": 55,
+    "normalized_summary_en": "Reports disconnecting electrical connection.",
+    "visual_summary_en": "Wall switch/socket and loose wiring shown.",
+    "raw_cue_ids": [
+      "T017",
+      "T018",
+      "T019"
+    ],
+    "limitations": "Safe isolation not visually established.",
+    "excluded_from_technical_training": false
+  },
+  {
+    "id": "s06",
+    "start_s": 55,
+    "end_s": 65,
+    "normalized_summary_en": "Identifies water inlet and outlet.",
+    "visual_summary_en": "Camera pans across white pipework and corroded flanges.",
+    "raw_cue_ids": [
+      "T020",
+      "T021",
+      "T022",
+      "T023"
+    ],
+    "limitations": "Exact flow direction should be verified from equipment markings.",
+    "excluded_from_technical_training": false
+  },
+  {
+    "id": "s07",
+    "start_s": 65,
+    "end_s": 102,
+    "normalized_summary_en": "Explains seized screws and discusses alternative removal methods.",
+    "visual_summary_en": "Ring spanner applied to rusted flange fasteners.",
+    "raw_cue_ids": [
+      "T023",
+      "T024",
+      "T025",
+      "T026",
+      "T027",
+      "T028",
+      "T029",
+      "T030",
+      "T031",
+      "T032",
+      "T033",
+      "T034",
+      "T035"
+    ],
+    "limitations": "Alternatives narrated, not all demonstrated; safety review.",
+    "excluded_from_technical_training": false
+  },
+  {
+    "id": "s08",
+    "start_s": 102,
+    "end_s": 145,
+    "normalized_summary_en": "Reports removing motor/pump assembly for investigation.",
+    "visual_summary_en": "Hands work around flanges, lift pump; by 02:20 technician seated with detached pump.",
+    "raw_cue_ids": [
+      "T036",
+      "T037",
+      "T038",
+      "T039",
+      "T040",
+      "T041",
+      "T042",
+      "T043",
+      "T044",
+      "T045",
+      "T046",
+      "T047",
+      "T048",
+      "T049",
+      "T050",
+      "T051"
+    ],
+    "limitations": "Edited sequence, no continuous removal proof.",
+    "excluded_from_technical_training": false
+  },
+  {
+    "id": "s09",
+    "start_s": 145,
+    "end_s": 160,
+    "normalized_summary_en": "Narrates power, voltage, speed and pipe size.",
+    "visual_summary_en": "Detached pipes and clear pump nameplate close-up.",
+    "raw_cue_ids": [
+      "T051",
+      "T052",
+      "T053",
+      "T054",
+      "T055"
+    ],
+    "limitations": "Frame corrects RPM; transcribe plate separately.",
+    "excluded_from_technical_training": false
+  },
+  {
+    "id": "s10",
+    "start_s": 160,
+    "end_s": 198,
+    "normalized_summary_en": "Explains access to rotate/check fan and shaft.",
+    "visual_summary_en": "Technician loosens and lifts red ventilated rear cover, exposing pale fan.",
+    "raw_cue_ids": [
+      "T056",
+      "T057",
+      "T058",
+      "T059",
+      "T060",
+      "T061",
+      "T062",
+      "T063",
+      "T064",
+      "T065",
+      "T066",
+      "T067",
+      "T068",
+      "T069"
+    ],
+    "limitations": "Isolation not established by frames.",
+    "excluded_from_technical_training": false
+  },
+  {
+    "id": "s11",
+    "start_s": 198,
+    "end_s": 209,
+    "normalized_summary_en": "Reports intermittent resistance; suspects impeller obstruction.",
+    "visual_summary_en": "Hands manipulate exposed fan while pump is on floor.",
+    "raw_cue_ids": [
+      "T069",
+      "T070",
+      "T071",
+      "T072",
+      "T073"
+    ],
+    "limitations": "No internal impeller or debris shown.",
+    "excluded_from_technical_training": false
+  },
+  {
+    "id": "s12",
+    "start_s": 209,
+    "end_s": 242,
+    "normalized_summary_en": "Identifies capacitor and pump connections.",
+    "visual_summary_en": "Cut to worn wooden bench; technician rotates assembly and points at cylindrical capacitor and pump ends.",
+    "raw_cue_ids": [
+      "T074",
+      "T075",
+      "T076",
+      "T077",
+      "T078",
+      "T079",
+      "T080",
+      "T081",
+      "T082",
+      "T083",
+      "T084",
+      "T085"
+    ],
+    "limitations": "Component role reported; exact wiring topology not established.",
+    "excluded_from_technical_training": false
+  },
+  {
+    "id": "s13",
+    "start_s": 242,
+    "end_s": 273,
+    "normalized_summary_en": "Reports fan/shaft sometimes stops, attributes it to debris.",
+    "visual_summary_en": "Close-up of exposed fan being pushed/held; fan position changes between frames.",
+    "raw_cue_ids": [
+      "T086",
+      "T087",
+      "T088",
+      "T089",
+      "T090",
+      "T091",
+      "T092",
+      "T093",
+      "T094",
+      "T095",
+      "T096",
+      "T097"
+    ],
+    "limitations": "Resistance not quantifiable visually; debris not shown.",
+    "excluded_from_technical_training": false
+  },
+  {
+    "id": "s14",
+    "start_s": 273,
+    "end_s": 294,
+    "normalized_summary_en": "Discusses potential mechanical seal leakage.",
+    "visual_summary_en": "Camera close-up of corroded gap between motor body and pump housing.",
+    "raw_cue_ids": [
+      "T098",
+      "T099",
+      "T100",
+      "T101",
+      "T102",
+      "T103",
+      "T104",
+      "T105"
+    ],
+    "limitations": "No active leak or specific seal condition verified.",
+    "excluded_from_technical_training": false
+  },
+  {
+    "id": "s15",
+    "start_s": 294,
+    "end_s": 321,
+    "normalized_summary_en": "Reports manual assistance and suspects capacitor circuit.",
+    "visual_summary_en": "Exposed fan, loose conductors and switched power strip shown; fan blurred at 05:10 and stationary at 05:15.",
+    "raw_cue_ids": [
+      "T105",
+      "T106",
+      "T107",
+      "T108",
+      "T109",
+      "T110",
+      "T111",
+      "T112"
+    ],
+    "limitations": "Hazardous demonstration, not recommended procedure; no diagnostic certainty from footage alone.",
+    "excluded_from_technical_training": false
+  },
+  {
+    "id": "s16",
+    "start_s": 321,
+    "end_s": 350,
+    "normalized_summary_en": "Reports finding disconnected wire and reconnecting it.",
+    "visual_summary_en": "Hands open red capacitor terminal cover and handle exposed wire ends at capacitor terminals.",
+    "raw_cue_ids": [
+      "T113",
+      "T114",
+      "T115",
+      "T116",
+      "T117",
+      "T118",
+      "T119",
+      "T120",
+      "T121",
+      "T122",
+      "T123"
+    ],
+    "limitations": "Exact electrical joint quality and capacitor health unverified.",
+    "excluded_from_technical_training": false
+  },
+  {
+    "id": "s17",
+    "start_s": 350,
+    "end_s": 378,
+    "normalized_summary_en": "Reports motor now starts and attributes fault to broken wire.",
+    "visual_summary_en": "Fan stationary at 05:50, motion blur at 05:55, stationary at 06:00, blur at 06:05/06:15.",
+    "raw_cue_ids": [
+      "T123",
+      "T124",
+      "T125",
+      "T126",
+      "T127",
+      "T128"
+    ],
+    "limitations": "Edited tests; no capacitance measurement shown; electrical safety flag.",
+    "excluded_from_technical_training": false
+  },
+  {
+    "id": "s18",
+    "start_s": 378,
+    "end_s": 389,
+    "normalized_summary_en": "Reports residual mechanical resistance.",
+    "visual_summary_en": "Pump remains on bench; spray can introduced.",
+    "raw_cue_ids": [
+      "T129",
+      "T130",
+      "T131",
+      "T132",
+      "T133"
+    ],
+    "limitations": "No quantified friction.",
+    "excluded_from_technical_training": false
+  },
+  {
+    "id": "s19",
+    "start_s": 389,
+    "end_s": 408,
+    "normalized_summary_en": "Reports using vehicle chain spray near seal/head/bearing.",
+    "visual_summary_en": "Aerosol can aimed at pump/motor gap and pump opening; assembly repositioned.",
+    "raw_cue_ids": [
+      "T133",
+      "T134",
+      "T135",
+      "T136",
+      "T137",
+      "T138",
+      "T139",
+      "T140"
+    ],
+    "limitations": "Compatibility and exact deposition not established; not validated repair advice.",
+    "excluded_from_technical_training": false
+  },
+  {
+    "id": "s20",
+    "start_s": 408,
+    "end_s": 429,
+    "normalized_summary_en": "Reports smoother running, mentions debris.",
+    "visual_summary_en": "Exposed fan visibly blurred at 06:50/06:55, technician beside motor at 07:00.",
+    "raw_cue_ids": [
+      "T141",
+      "T142",
+      "T143",
+      "T144",
+      "T145",
+      "T146",
+      "T147",
+      "T148"
+    ],
+    "limitations": "Debris removal and durability not demonstrated; safety flag.",
+    "excluded_from_technical_training": false
+  },
+  {
+    "id": "s21",
+    "start_s": 429,
+    "end_s": 443,
+    "normalized_summary_en": "Says household urgently needs water and skips showing complete cleaning.",
+    "visual_summary_en": "Pump carried by red handle toward installation location.",
+    "raw_cue_ids": [
+      "T148",
+      "T149",
+      "T150",
+      "T151",
+      "T152",
+      "T153"
+    ],
+    "limitations": "Reason known from narration, not visible alone.",
+    "excluded_from_technical_training": false
+  },
+  {
+    "id": "s22",
+    "start_s": 443,
+    "end_s": 465,
+    "normalized_summary_en": "Reports setting seals and using spray.",
+    "visual_summary_en": "Hands position dark circular flange sealing pieces; white residue visible around ports.",
+    "raw_cue_ids": [
+      "T154",
+      "T155",
+      "T156",
+      "T157",
+      "T158",
+      "T159",
+      "T160",
+      "T161"
+    ],
+    "limitations": "Distinguish pipe flange gaskets from internal mechanical shaft seal.",
+    "excluded_from_technical_training": false
+  },
+  {
+    "id": "s23",
+    "start_s": 465,
+    "end_s": 485,
+    "normalized_summary_en": "Reports reinstallation in confined space.",
+    "visual_summary_en": "Pump placed beneath white pipes; spanner applied to flange fasteners.",
+    "raw_cue_ids": [
+      "T162",
+      "T163",
+      "T164",
+      "T165",
+      "T166",
+      "T167",
+      "T168",
+      "T169"
+    ],
+    "limitations": "Torque, sealing and wiring compliance not verified.",
+    "excluded_from_technical_training": false
+  },
+  {
+    "id": "s24",
+    "start_s": 485,
+    "end_s": 500,
+    "normalized_summary_en": "Suggests spray/oil to prevent corrosion.",
+    "visual_summary_en": "Green aerosol can shown near installed fittings.",
+    "raw_cue_ids": [
+      "T170",
+      "T171",
+      "T172",
+      "T173",
+      "T174",
+      "T175"
+    ],
+    "limitations": "Absolute no-rust claim not established.",
+    "excluded_from_technical_training": false
+  },
+  {
+    "id": "s25",
+    "start_s": 500,
+    "end_s": 522,
+    "normalized_summary_en": "Reports pump running before water reaches destination.",
+    "visual_summary_en": "Clamp meter placed next to reinstalled pump; display 1.7 at 08:25.",
+    "raw_cue_ids": [
+      "T176",
+      "T177",
+      "T178",
+      "T179",
+      "T180",
+      "T181"
+    ],
+    "limitations": "Water delivery not visible.",
+    "excluded_from_technical_training": false
+  },
+  {
+    "id": "s26",
+    "start_s": 522,
+    "end_s": 535,
+    "normalized_summary_en": "Reports water reaches upper destination and current rises.",
+    "visual_summary_en": "Display rises to 3.3 at 08:47 and 3.4 at 08:50.",
+    "raw_cue_ids": [
+      "T182",
+      "T183",
+      "T184",
+      "T185"
+    ],
+    "limitations": "Flow and pressure not independently measured.",
+    "excluded_from_technical_training": false
+  },
+  {
+    "id": "s27",
+    "start_s": 535,
+    "end_s": 568,
+    "normalized_summary_en": "Reports household voltage falling around 160 V and recommends stabilizer.",
+    "visual_summary_en": "Edited labels 180 V, 150 V, 220 V appear over current meter; fire graphic later appears.",
+    "raw_cue_ids": [
+      "T186",
+      "T187",
+      "T188",
+      "T189",
+      "T190",
+      "T191",
+      "T192",
+      "T193",
+      "T194",
+      "T195",
+      "T196",
+      "T197",
+      "T198",
+      "T199",
+      "T200"
+    ],
+    "limitations": "Voltage labels are editorial, not independent voltmeter evidence; fire graphic not actual fire.",
+    "excluded_from_technical_training": false
+  },
+  {
+    "id": "s28",
+    "start_s": 568,
+    "end_s": 577.2,
+    "normalized_summary_en": "Closing/channel promotion.",
+    "visual_summary_en": "Cut to presenter in pink shirt.",
+    "raw_cue_ids": [
+      "T200",
+      "T201",
+      "T202",
+      "T203"
+    ],
+    "limitations": "Exclude from technical action dataset.",
+    "excluded_from_technical_training": true
+  }
+]

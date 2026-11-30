@@ -1,0 +1,124 @@
+[
+  {
+    "checkpoint_id": "C04",
+    "input": "Capacitor kharab nahi tha, bas wire nikla hua tha.",
+    "result": {
+      "language": "hi-IN",
+      "spoken_response": "समझ गया, आपने कनेक्शन की समस्या बताई है।",
+      "claims": [
+        {
+          "field": "electrical_finding",
+          "value": "Disconnected capacitor wire",
+          "certainty": "asserted",
+          "comparison": "consistent_with_source",
+          "evidence_ids": [
+            "s16_n",
+            "s16_v"
+          ],
+          "knowledge_ids": [
+            "K01"
+          ],
+          "explanation": "Narration reports a disconnected wire.",
+          "safety_review_required": false
+        },
+        {
+          "field": "component_condition",
+          "value": "Participant reports capacitor was not defective",
+          "certainty": "negated",
+          "comparison": "insufficient_detail",
+          "evidence_ids": [
+            "s17_n"
+          ],
+          "knowledge_ids": [
+            "K10"
+          ],
+          "explanation": "Independent capacitance measurement not shown.",
+          "safety_review_required": false
+        }
+      ],
+      "missing_fields": [
+        "basis"
+      ],
+      "followup_question": "क्या कैपेसिटर की क्षमता अलग से मापी गई थी?",
+      "next_action": {
+        "type": "stay_and_clarify",
+        "checkpoint_id": "C04"
+      }
+    }
+  },
+  {
+    "checkpoint_id": "C03",
+    "input": "शायद अंदर कचरा था, मैंने नहीं देखा।",
+    "result": {
+      "language": "hi-IN",
+      "spoken_response": "मैं इसे संभावित कारण के रूप में दर्ज कर रहा हूँ।",
+      "claims": [
+        {
+          "field": "mechanical_hypothesis",
+          "value": "Possible internal debris",
+          "certainty": "possible",
+          "comparison": "consistent_with_source",
+          "evidence_ids": [
+            "s13_n"
+          ],
+          "knowledge_ids": [
+            "K03"
+          ],
+          "explanation": "Narration suggests debris; no direct view.",
+          "safety_review_required": false
+        },
+        {
+          "field": "direct_evidence",
+          "value": "Participant did not see debris",
+          "certainty": "negated",
+          "comparison": "consistent_with_source",
+          "evidence_ids": [
+            "s13_v"
+          ],
+          "knowledge_ids": [],
+          "explanation": "No debris clearly shown.",
+          "safety_review_required": false
+        }
+      ],
+      "missing_fields": [],
+      "followup_question": null,
+      "next_action": {
+        "type": "request_confirmation",
+        "checkpoint_id": "C03"
+      }
+    }
+  },
+  {
+    "checkpoint_id": "C08",
+    "input": "The meter measured 150 volts.",
+    "result": {
+      "language": "en-IN",
+      "spoken_response": "The clip shows an edited voltage label, which is different from an instrument measurement.",
+      "claims": [
+        {
+          "field": "voltage_uncertainty",
+          "value": "Participant reports 150 V measured",
+          "certainty": "asserted",
+          "comparison": "potential_conflict",
+          "evidence_ids": [
+            "overlay_545",
+            "meter_545"
+          ],
+          "knowledge_ids": [
+            "K12"
+          ],
+          "explanation": "The displayed instrument reading is current, not independent voltage.",
+          "safety_review_required": false
+        }
+      ],
+      "missing_fields": [
+        "overlay_distinction"
+      ],
+      "followup_question": "Did you see a separate voltage measurement in the footage?",
+      "next_action": {
+        "type": "stay_and_clarify",
+        "checkpoint_id": "C08"
+      }
+    }
+  }
+]

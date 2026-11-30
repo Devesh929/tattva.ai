@@ -1,0 +1,10 @@
+import {test,before,after} from 'node:test';
+import assert from 'node:assert/strict';
+import {spawn} from 'node:child_process';
+const base='http://127.0.0.1:37641';let server;
+before(async()=>{server=spawn(process.execPath,['server.mjs'],{env:{...process.env,PORT:'37641',HOST:'127.0.0.1',SARVAM_API_KEY:'',APP_MODE:'evaluation'},stdio:'ignore'});for(let i=0;i<40;i++){try{await fetch(base+'/api/health');return;}catch{await new Promise(r=>setTimeout(r,100));}}throw Error('server startup failed');});after(()=>server?.kill());
+test('landing page and bundled context',async()=>{const r=await fetch(base);assert.equal(r.status,200);assert.match(await r.text(),/Tattva AI/);const d=await(await fetch(base+'/data/interview-roadmap.json')).json();assert.equal(d.checkpoints.length,8);});
+test('no-key startup and blocked provider calls',async()=>{const c=await(await fetch(base+'/api/capabilities')).json();assert.equal(c.live,false);const r=await fetch(base+'/api/turn',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({text:'wire disconnected',checkpoint:'C04'})});assert.equal(r.status,503);});
+test('secret files and private transcript not served',async()=>{for(const p of ['/.env','/server.mjs','/private-reference/transcript-raw.txt'])assert.equal((await fetch(base+p)).status,404);});
+test('range requests for audio',async()=>{const r=await fetch(base+'/assets/scene-1.mp3',{headers:{Range:'bytes=0-99'}});assert.equal(r.status,206);assert.equal((await r.arrayBuffer()).byteLength,100);});
+test('cross-origin requests denied',async()=>{const r=await fetch(base+'/api/turn',{method:'POST',headers:{Origin:'https://untrusted.test','Content-Type':'application/json'},body:'{}'});assert.equal(r.status,403);});

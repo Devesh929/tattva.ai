@@ -1,0 +1,102 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "language",
+    "raw_answer",
+    "cue_id",
+    "claims",
+    "missing_fields",
+    "suggested_clarification",
+    "next_action"
+  ],
+  "properties": {
+    "language": {
+      "type": "string"
+    },
+    "raw_answer": {
+      "type": "string"
+    },
+    "cue_id": {
+      "enum": [
+        "pump-A",
+        "pump-B",
+        "pump-C"
+      ]
+    },
+    "claims": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "field",
+          "value",
+          "certainty",
+          "comparison",
+          "evidence_ids",
+          "explanation",
+          "safety_review_required"
+        ],
+        "properties": {
+          "field": {
+            "type": "string",
+            "minLength": 1
+          },
+          "value": {
+            "type": "string",
+            "minLength": 1
+          },
+          "certainty": {
+            "enum": [
+              "asserted",
+              "hypothesis",
+              "uncertain",
+              "unknown"
+            ]
+          },
+          "comparison": {
+            "enum": [
+              "consistent_with_source",
+              "potential_conflict",
+              "new_unverified",
+              "insufficient_detail",
+              "not_in_source"
+            ]
+          },
+          "evidence_ids": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "explanation": {
+            "type": "string"
+          },
+          "safety_review_required": {
+            "type": "boolean"
+          }
+        }
+      }
+    },
+    "missing_fields": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "suggested_clarification": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "next_action": {
+      "enum": [
+        "wait_for_operator",
+        "clarify"
+      ]
+    }
+  }
+}

@@ -1,0 +1,192 @@
+[
+  {
+    "path": "assets/pump.webp",
+    "type": "generated_illustration",
+    "note": "Illustrative only, not source footage. Carpentry cover represents generic hand-tool work."
+  },
+  {
+    "path": "assets/cnc.webp",
+    "type": "generated_illustration",
+    "note": "Illustrative only, not source footage. Carpentry cover represents generic hand-tool work."
+  },
+  {
+    "path": "assets/weaving.webp",
+    "type": "generated_illustration",
+    "note": "Illustrative only, not source footage. Carpentry cover represents generic hand-tool work."
+  },
+  {
+    "path": "assets/jewelry.webp",
+    "type": "generated_illustration",
+    "note": "Illustrative only, not source footage. Carpentry cover represents generic hand-tool work."
+  },
+  {
+    "path": "assets/assembly.webp",
+    "type": "generated_illustration",
+    "note": "Illustrative only, not source footage. Carpentry cover represents generic hand-tool work."
+  },
+  {
+    "path": "assets/carpentry.webp",
+    "type": "generated_illustration",
+    "note": "Illustrative only, not source footage. Carpentry cover represents generic hand-tool work."
+  },
+  {
+    "path": "assets/welding.webp",
+    "type": "generated_illustration",
+    "note": "Cropped illustrative thumbnail, low-resolution source; replace with authorized dataset image when available."
+  },
+  {
+    "path": "assets/bike.webp",
+    "type": "generated_illustration",
+    "note": "Cropped illustrative thumbnail, low-resolution source; replace with authorized dataset image when available."
+  },
+  {
+    "path": "assets/winding.webp",
+    "type": "generated_illustration",
+    "note": "Cropped illustrative thumbnail, low-resolution source; replace with authorized dataset image when available."
+  },
+  {
+    "path": "assets/plumbing.webp",
+    "type": "generated_illustration",
+    "note": "Cropped illustrative thumbnail, low-resolution source; replace with authorized dataset image when available."
+  },
+  {
+    "path": "assets/ac.webp",
+    "type": "generated_illustration",
+    "note": "Cropped illustrative thumbnail, low-resolution source; replace with authorized dataset image when available."
+  },
+  {
+    "path": "assets/sewing.webp",
+    "type": "original_schematic",
+    "note": "Conceptual diagram, not source evidence."
+  },
+  {
+    "path": "assets/electronics.webp",
+    "type": "original_schematic",
+    "note": "Conceptual diagram, not source evidence."
+  },
+  {
+    "path": "private-reference/frames/pump-020.jpg",
+    "type": "actual_source_frame_private",
+    "time_s": 20,
+    "note": "Extracted from supplied pump MP4; rights unverified, private review only."
+  },
+  {
+    "path": "private-reference/frames/pump-150.jpg",
+    "type": "actual_source_frame_private",
+    "time_s": 150,
+    "note": "Extracted from supplied pump MP4; rights unverified, private review only."
+  },
+  {
+    "path": "private-reference/frames/pump-250.jpg",
+    "type": "actual_source_frame_private",
+    "time_s": 250,
+    "note": "Extracted from supplied pump MP4; rights unverified, private review only."
+  },
+  {
+    "path": "private-reference/frames/pump-310.jpg",
+    "type": "actual_source_frame_private",
+    "time_s": 310,
+    "note": "Extracted from supplied pump MP4; rights unverified, private review only."
+  },
+  {
+    "path": "private-reference/frames/pump-331.jpg",
+    "type": "actual_source_frame_private",
+    "time_s": 331,
+    "note": "Extracted from supplied pump MP4; rights unverified, private review only."
+  },
+  {
+    "path": "private-reference/frames/pump-345.jpg",
+    "type": "actual_source_frame_private",
+    "time_s": 345,
+    "note": "Extracted from supplied pump MP4; rights unverified, private review only."
+  },
+  {
+    "path": "private-reference/frames/pump-369.jpg",
+    "type": "actual_source_frame_private",
+    "time_s": 369,
+    "note": "Extracted from supplied pump MP4; rights unverified, private review only."
+  },
+  {
+    "path": "private-reference/frames/pump-430.jpg",
+    "type": "actual_source_frame_private",
+    "time_s": 430,
+    "note": "Extracted from supplied pump MP4; rights unverified, private review only."
+  },
+  {
+    "path": "private-reference/frames/pump-527.jpg",
+    "type": "actual_source_frame_private",
+    "time_s": 527,
+    "note": "Extracted from supplied pump MP4; rights unverified, private review only."
+  },
+  {
+    "path": "private-reference/frames/pump-545.jpg",
+    "type": "actual_source_frame_private",
+    "time_s": 545,
+    "note": "Extracted from supplied pump MP4; rights unverified, private review only."
+  },
+  {
+    "path": "assets/map-ac.svg",
+    "type": "editorial_process_map",
+    "note": "Sequence based on transcript-derived stages or clearly labeled templates."
+  },
+  {
+    "path": "assets/map-welding.svg",
+    "type": "editorial_process_map",
+    "note": "Sequence based on transcript-derived stages or clearly labeled templates."
+  },
+  {
+    "path": "assets/map-bike.svg",
+    "type": "editorial_process_map",
+    "note": "Sequence based on transcript-derived stages or clearly labeled templates."
+  },
+  {
+    "path": "assets/map-winding.svg",
+    "type": "editorial_process_map",
+    "note": "Sequence based on transcript-derived stages or clearly labeled templates."
+  },
+  {
+    "path": "assets/map-pump.svg",
+    "type": "editorial_process_map",
+    "note": "Sequence based on transcript-derived stages or clearly labeled templates."
+  },
+  {
+    "path": "assets/map-jewelry.svg",
+    "type": "editorial_process_map",
+    "note": "Sequence based on transcript-derived stages or clearly labeled templates."
+  },
+  {
+    "path": "assets/map-weaving.svg",
+    "type": "editorial_process_map",
+    "note": "Sequence based on transcript-derived stages or clearly labeled templates."
+  },
+  {
+    "path": "assets/map-cnc.svg",
+    "type": "editorial_process_map",
+    "note": "Sequence based on transcript-derived stages or clearly labeled templates."
+  },
+  {
+    "path": "assets/map-sewing.svg",
+    "type": "editorial_process_map",
+    "note": "Sequence based on transcript-derived stages or clearly labeled templates."
+  },
+  {
+    "path": "assets/map-carpentry.svg",
+    "type": "editorial_process_map",
+    "note": "Sequence based on transcript-derived stages or clearly labeled templates."
+  },
+  {
+    "path": "assets/map-plumbing.svg",
+    "type": "editorial_process_map",
+    "note": "Sequence based on transcript-derived stages or clearly labeled templates."
+  },
+  {
+    "path": "assets/map-electronics.svg",
+    "type": "editorial_process_map",
+    "note": "Sequence based on transcript-derived stages or clearly labeled templates."
+  },
+  {
+    "path": "assets/map-assembly.svg",
+    "type": "editorial_process_map",
+    "note": "Sequence based on transcript-derived stages or clearly labeled templates."
+  }
+]

@@ -1,0 +1,315 @@
+{
+  "full_path": [
+    "C01",
+    "C02",
+    "C03",
+    "C04",
+    "C05",
+    "C06",
+    "C07",
+    "C08"
+  ],
+  "quick_demo_path": [
+    "C04",
+    "C05",
+    "C07"
+  ],
+  "intro_hi": "नमस्ते! मैं तत्त्वा हूँ। मैं आपको इस वीडियो के कुछ छोटे हिस्से दिखाऊँगा और आपके अनुभव से समझना चाहूँगा कि इनमें क्या हुआ। आप अपनी पसंद की भाषा में जवाब दें।",
+  "intro_en": "Hello, I am Tattva. I will show you short clips and ask you about what you notice and why. Answer in your preferred language.",
+  "checkpoints": [
+    {
+      "id": "C01",
+      "title": "Initial symptoms",
+      "clip": {
+        "start_s": 18,
+        "end_s": 30,
+        "focus_s": 20,
+        "object_id": "clamp_meter"
+      },
+      "question": {
+        "hi-IN": "इस हिस्से में मोटर के साथ क्या समस्या दिखाई या सुनाई दे रही है?",
+        "en-IN": "What problem do you notice in this clip?"
+      },
+      "required_fields": [
+        "symptom",
+        "current_observation"
+      ],
+      "evidence_ids": [
+        "s03_v",
+        "s03_n",
+        "meter_20",
+        "plate_150"
+      ],
+      "knowledge_ids": [
+        "K01",
+        "K02"
+      ],
+      "followup_examples_hi": [
+        "क्या यह रीडिंग अकेले खराबी की वजह साबित करती है?",
+        "क्या उस समय सप्लाई वोल्टेज भी मापा गया था?"
+      ],
+      "expected_context": "Failed rotation and high current are reported; exact fault not established.",
+      "allow_skip": true,
+      "maximum_followups": 2,
+      "confirmation_required": true
+    },
+    {
+      "id": "C02",
+      "title": "Nameplate",
+      "clip": {
+        "start_s": 149,
+        "end_s": 155,
+        "focus_s": 150,
+        "object_id": "nameplate"
+      },
+      "question": {
+        "hi-IN": "नेमप्लेट से इस मोटर के बारे में क्या जानकारी मिलती है?",
+        "en-IN": "What does the nameplate tell you about this motor?"
+      },
+      "required_fields": [
+        "rated_current",
+        "speed",
+        "capacitor_rating"
+      ],
+      "evidence_ids": [
+        "plate_150",
+        "s09_v",
+        "s09_n"
+      ],
+      "knowledge_ids": [
+        "K10"
+      ],
+      "followup_examples_hi": [
+        "रेटेड करंट कितनी है?",
+        "कैपेसिटर की रेटिंग और उसकी असली हालत में क्या फर्क है?"
+      ],
+      "expected_context": "4.5 A, 2780 RPM, 15 µF / 440 V; actual installed component condition unknown.",
+      "allow_skip": true,
+      "maximum_followups": 2,
+      "confirmation_required": true
+    },
+    {
+      "id": "C03",
+      "title": "Mechanical reasoning",
+      "clip": {
+        "start_s": 243,
+        "end_s": 253,
+        "focus_s": 250,
+        "object_id": "cooling_fan"
+      },
+      "question": {
+        "hi-IN": "यहाँ टेक्नीशियन क्या जाँच रहा है और क्यों?",
+        "en-IN": "What is the technician checking here, and why?"
+      },
+      "required_fields": [
+        "inspection_purpose",
+        "mechanical_hypothesis",
+        "direct_evidence"
+      ],
+      "evidence_ids": [
+        "s11_v",
+        "s11_n",
+        "s13_v",
+        "s13_n"
+      ],
+      "knowledge_ids": [
+        "K01",
+        "K03",
+        "K04",
+        "K06"
+      ],
+      "followup_examples_hi": [
+        "क्या कचरा वास्तव में दिखाई दिया था या यह सिर्फ अनुमान है?",
+        "क्या यह बाहर का कूलिंग फैन है या अंदर का इम्पेलर?"
+      ],
+      "expected_context": "External fan manipulation; intermittent resistance reported; internal debris not shown.",
+      "allow_skip": true,
+      "maximum_followups": 2,
+      "confirmation_required": true
+    },
+    {
+      "id": "C04",
+      "title": "Electrical finding",
+      "clip": {
+        "start_s": 321,
+        "end_s": 339,
+        "focus_s": 331,
+        "object_id": "capacitor_terminal"
+      },
+      "question": {
+        "hi-IN": "इस हिस्से में टेक्नीशियन ने कौन सी समस्या पहचानी?",
+        "en-IN": "What fault does the technician identify in this clip?"
+      },
+      "required_fields": [
+        "electrical_finding",
+        "component_condition",
+        "basis"
+      ],
+      "evidence_ids": [
+        "s16_v",
+        "s16_n",
+        "s17_n",
+        "plate_150"
+      ],
+      "knowledge_ids": [
+        "K01",
+        "K06",
+        "K10"
+      ],
+      "followup_examples_hi": [
+        "क्या कैपेसिटर की क्षमता अलग से मापी गई थी?",
+        "यह कैपेसिटर की खराबी है या उसके कनेक्शन की समस्या?"
+      ],
+      "expected_context": "Disconnected connection reported; independent capacitor health not established.",
+      "allow_skip": true,
+      "maximum_followups": 2,
+      "confirmation_required": true
+    },
+    {
+      "id": "C05",
+      "title": "Partial outcome",
+      "clip": {
+        "start_s": 363,
+        "end_s": 378,
+        "focus_s": 365,
+        "object_id": "cooling_fan"
+      },
+      "question": {
+        "hi-IN": "कनेक्शन ठीक करने के बाद क्या बदलाव आया, और क्या समस्या बाकी थी?",
+        "en-IN": "What changed after the connection repair, and what remained unresolved?"
+      },
+      "required_fields": [
+        "electrical_outcome",
+        "remaining_mechanical_issue"
+      ],
+      "evidence_ids": [
+        "s17_v",
+        "s17_n",
+        "s18_n"
+      ],
+      "knowledge_ids": [
+        "K04",
+        "K07",
+        "K10"
+      ],
+      "followup_examples_hi": [
+        "क्या घूमने से कैपेसिटर की पूरी हालत साबित होती है?",
+        "क्या जाम होने की वजह पूरी तरह साफ हो गई थी?"
+      ],
+      "expected_context": "Rotation observed in samples, startup improvement reported; residual resistance.",
+      "allow_skip": true,
+      "maximum_followups": 2,
+      "confirmation_required": true
+    },
+    {
+      "id": "C06",
+      "title": "Decision context",
+      "clip": {
+        "start_s": 426,
+        "end_s": 441,
+        "focus_s": 430,
+        "object_id": null
+      },
+      "question": {
+        "hi-IN": "टेक्नीशियन ने पूरी सफाई दिखाए बिना मोटर वापस लगाने का फैसला क्यों किया?",
+        "en-IN": "Why did the technician decide to reinstall without showing a full cleaning?"
+      },
+      "required_fields": [
+        "decision_constraint",
+        "unverified_work"
+      ],
+      "evidence_ids": [
+        "s21_v",
+        "s21_n",
+        "s20_n"
+      ],
+      "knowledge_ids": [
+        "K11",
+        "K13"
+      ],
+      "followup_examples_hi": [
+        "क्या वीडियो में पूरा कचरा निकालते हुए दिखाया गया है?"
+      ],
+      "expected_context": "Urgent need for water reported; complete cleaning not demonstrated.",
+      "allow_skip": true,
+      "maximum_followups": 2,
+      "confirmation_required": true
+    },
+    {
+      "id": "C07",
+      "title": "Outcome and current",
+      "clip": {
+        "start_s": 522,
+        "end_s": 532,
+        "focus_s": 527,
+        "object_id": "clamp_meter"
+      },
+      "question": {
+        "hi-IN": "रिपेयर के बाद मोटर की स्थिति के बारे में इस हिस्से से क्या पता चलता है?",
+        "en-IN": "What can we conclude from this part after repair?"
+      },
+      "required_fields": [
+        "post_repair_current",
+        "reported_outcome",
+        "limitations"
+      ],
+      "evidence_ids": [
+        "meter_527",
+        "meter_530",
+        "s26_v",
+        "s26_n",
+        "plate_150"
+      ],
+      "knowledge_ids": [
+        "K02",
+        "K07",
+        "K13"
+      ],
+      "followup_examples_hi": [
+        "क्या पानी का फ्लो या प्रेशर अलग से मापा गया था?",
+        "क्या इस रीडिंग से लंबे समय की परफॉर्मेंस साबित होती है?"
+      ],
+      "expected_context": "3.3 and 3.4 A displayed; water delivery reported; long-term performance unknown.",
+      "allow_skip": true,
+      "maximum_followups": 2,
+      "confirmation_required": true
+    },
+    {
+      "id": "C08",
+      "title": "Source discrepancy",
+      "clip": {
+        "start_s": 540,
+        "end_s": 551,
+        "focus_s": 545,
+        "object_id": "clamp_meter"
+      },
+      "question": {
+        "hi-IN": "इस हिस्से में मीटर की रीडिंग और स्क्रीन पर लिखे वोल्टेज में क्या फर्क है?",
+        "en-IN": "How is the meter reading different from the voltage text on screen?"
+      },
+      "required_fields": [
+        "current_observation",
+        "overlay_distinction",
+        "voltage_uncertainty"
+      ],
+      "evidence_ids": [
+        "meter_545",
+        "overlay_545",
+        "s27_n",
+        "s27_v",
+        "fire_graphic"
+      ],
+      "knowledge_ids": [
+        "K02",
+        "K12"
+      ],
+      "followup_examples_hi": [
+        "क्या वोल्टेज किसी अलग मीटर से मापा हुआ दिखाई देता है?"
+      ],
+      "expected_context": "5.5 A displayed; 150 V edited label; narration mentions ~160 V; independent voltage measurement absent.",
+      "allow_skip": true,
+      "maximum_followups": 2,
+      "confirmation_required": true
+    }
+  ]
+}

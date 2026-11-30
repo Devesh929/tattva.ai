@@ -1,0 +1,104 @@
+{
+  "coordinate_system": "normalized top-left x,y,width,height of actual 640x360 video content, not container; approximate manual estimates from contact sheet; recheck in browser before use",
+  "render_policy": "freeze only at focus_s, hide while moving or seeking; use no ROI if media version differs; no tracking claimed",
+  "regions": [
+    {
+      "id": "R01",
+      "object_id": "clamp_meter",
+      "focus_s": 20,
+      "bbox": {
+        "x": 0.45,
+        "y": 0.68,
+        "w": 0.22,
+        "h": 0.2
+      },
+      "label": "display",
+      "shape": "rect",
+      "review_status": "approximate_manual_recheck_required"
+    },
+    {
+      "id": "R02",
+      "object_id": "nameplate",
+      "focus_s": 150,
+      "bbox": {
+        "x": 0.02,
+        "y": 0.12,
+        "w": 0.94,
+        "h": 0.76
+      },
+      "label": "rating plate",
+      "shape": "rect",
+      "review_status": "approximate_manual_recheck_required"
+    },
+    {
+      "id": "R03",
+      "object_id": "cooling_fan",
+      "focus_s": 250,
+      "bbox": {
+        "x": 0.28,
+        "y": 0.13,
+        "w": 0.52,
+        "h": 0.78
+      },
+      "label": "external cooling fan",
+      "shape": "ellipse",
+      "review_status": "approximate_manual_recheck_required"
+    },
+    {
+      "id": "R04",
+      "object_id": "capacitor_terminal",
+      "focus_s": 331,
+      "bbox": {
+        "x": 0.57,
+        "y": 0.38,
+        "w": 0.3,
+        "h": 0.32
+      },
+      "label": "terminal/wire area",
+      "shape": "ellipse",
+      "review_status": "approximate_manual_recheck_required"
+    },
+    {
+      "id": "R05",
+      "object_id": "cooling_fan",
+      "focus_s": 365,
+      "bbox": {
+        "x": 0.46,
+        "y": 0.42,
+        "w": 0.31,
+        "h": 0.51
+      },
+      "label": "external fan",
+      "shape": "ellipse",
+      "review_status": "approximate_manual_recheck_required"
+    },
+    {
+      "id": "R06",
+      "object_id": "clamp_meter",
+      "focus_s": 527,
+      "bbox": {
+        "x": 0.49,
+        "y": 0.68,
+        "w": 0.2,
+        "h": 0.17
+      },
+      "label": "display",
+      "shape": "rect",
+      "review_status": "approximate_manual_recheck_required"
+    },
+    {
+      "id": "R07",
+      "object_id": "clamp_meter",
+      "focus_s": 545,
+      "bbox": {
+        "x": 0.49,
+        "y": 0.67,
+        "w": 0.2,
+        "h": 0.18
+      },
+      "label": "display",
+      "shape": "rect",
+      "review_status": "approximate_manual_recheck_required"
+    }
+  ]
+}

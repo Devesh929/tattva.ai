@@ -1,0 +1,183 @@
+[
+  {
+    "id": "K01",
+    "title": "Startup differential",
+    "statement": "Several causes can produce a non-running pump, including supply problems, an obstructed impeller, a capacitor fault or a loose connection.",
+    "source_url": "https://www.taropumps.com/media/1618/ommb002a-single-phase-monoblocks.pdf",
+    "printed_page": "19",
+    "segment_ids": [
+      "s03",
+      "s11",
+      "s15",
+      "s16"
+    ],
+    "scope": "general reference, not exact FLOMAX-II manual or regulatory advice in India",
+    "review_status": "reference_summary_not_expert_certified"
+  },
+  {
+    "id": "K02",
+    "title": "Excess current",
+    "statement": "Low supply voltage, winding faults, bearing wear and rubbing parts are among possible explanations for high current. Current alone is not diagnostic.",
+    "source_url": "https://www.taropumps.com/media/1618/ommb002a-single-phase-monoblocks.pdf",
+    "printed_page": "20",
+    "segment_ids": [
+      "s03",
+      "s25",
+      "s26",
+      "s27"
+    ],
+    "scope": "general reference, not exact FLOMAX-II manual or regulatory advice in India",
+    "review_status": "reference_summary_not_expert_certified"
+  },
+  {
+    "id": "K03",
+    "title": "Impeller and flow",
+    "statement": "Foreign material in an impeller is a possible cause of reduced delivery; it does not establish that debris was present in this pump.",
+    "source_url": "https://www.taropumps.com/media/1618/ommb002a-single-phase-monoblocks.pdf",
+    "printed_page": "20",
+    "segment_ids": [
+      "s11",
+      "s13",
+      "s20"
+    ],
+    "scope": "general reference, not exact FLOMAX-II manual or regulatory advice in India",
+    "review_status": "reference_summary_not_expert_certified"
+  },
+  {
+    "id": "K04",
+    "title": "Mechanical noise",
+    "statement": "Bearing wear, cavitation or shaft-related rubbing can contribute to noise or rough operation.",
+    "source_url": "https://www.taropumps.com/media/1618/ommb002a-single-phase-monoblocks.pdf",
+    "printed_page": "21",
+    "segment_ids": [
+      "s11",
+      "s13",
+      "s18"
+    ],
+    "scope": "general reference, not exact FLOMAX-II manual or regulatory advice in India",
+    "review_status": "reference_summary_not_expert_certified"
+  },
+  {
+    "id": "K05",
+    "title": "Seal and leakage",
+    "statement": "A failed shaft seal or damaged piping can be associated with leakage; external flange gaskets are a distinct component.",
+    "source_url": "https://www.taropumps.com/media/1618/ommb002a-single-phase-monoblocks.pdf",
+    "printed_page": "21",
+    "segment_ids": [
+      "s14",
+      "s22"
+    ],
+    "scope": "general reference, not exact FLOMAX-II manual or regulatory advice in India",
+    "review_status": "reference_summary_not_expert_certified"
+  },
+  {
+    "id": "K06",
+    "title": "Qualified inspection",
+    "statement": "The manual directs inspection after disconnection and troubleshooting by qualified people.",
+    "source_url": "https://www.taropumps.com/media/1618/ommb002a-single-phase-monoblocks.pdf",
+    "printed_page": "19",
+    "segment_ids": [
+      "s05",
+      "s10",
+      "s15",
+      "s16",
+      "s17"
+    ],
+    "scope": "general reference, not exact FLOMAX-II manual or regulatory advice in India",
+    "review_status": "reference_summary_not_expert_certified"
+  },
+  {
+    "id": "K07",
+    "title": "Post-maintenance review",
+    "statement": "A trial after maintenance is relevant; one visible reading cannot establish durability.",
+    "source_url": "https://www.taropumps.com/media/1618/ommb002a-single-phase-monoblocks.pdf",
+    "printed_page": "21",
+    "segment_ids": [
+      "s20",
+      "s25",
+      "s26"
+    ],
+    "scope": "general reference, not exact FLOMAX-II manual or regulatory advice in India",
+    "review_status": "reference_summary_not_expert_certified"
+  },
+  {
+    "id": "K08",
+    "title": "Machine guards",
+    "statement": "Exposed moving components create a safety concern. Guarding matters before return to service.",
+    "source_url": "https://www.osha.gov/etools/machine-guarding/introduction/safety-considerations",
+    "printed_page": null,
+    "segment_ids": [
+      "s15",
+      "s17",
+      "s20"
+    ],
+    "scope": "general reference, not exact FLOMAX-II manual or regulatory advice in India",
+    "review_status": "reference_summary_not_expert_certified"
+  },
+  {
+    "id": "K09",
+    "title": "Hazardous energy",
+    "statement": "Energy isolation and control are important before servicing machinery.",
+    "source_url": "https://www.osha.gov/etools/lockout-tagout/tutorial/energy-control-procedures/documentation",
+    "printed_page": null,
+    "segment_ids": [
+      "s05",
+      "s15",
+      "s16"
+    ],
+    "scope": "general reference, not exact FLOMAX-II manual or regulatory advice in India",
+    "review_status": "reference_summary_not_expert_certified"
+  },
+  {
+    "id": "K10",
+    "title": "Capacitor rating versus condition",
+    "statement": "Nameplate specifies rated capacitance and voltage; neither a label nor subsequent rotation establishes measured capacitance.",
+    "source_url": null,
+    "printed_page": null,
+    "segment_ids": [
+      "s09",
+      "s16",
+      "s17"
+    ],
+    "scope": "case-specific evidence limitation / reasoning rule",
+    "review_status": "reference_summary_not_expert_certified"
+  },
+  {
+    "id": "K11",
+    "title": "Spray suitability",
+    "statement": "No supplied model-specific source establishes chain-spray compatibility or indefinite rust prevention.",
+    "source_url": null,
+    "printed_page": null,
+    "segment_ids": [
+      "s19",
+      "s24"
+    ],
+    "scope": "case-specific evidence limitation / reasoning rule",
+    "review_status": "reference_summary_not_expert_certified"
+  },
+  {
+    "id": "K12",
+    "title": "Editorial evidence",
+    "statement": "Edited voltage labels and animated fire graphics are commentary, not instrument or event observations.",
+    "source_url": null,
+    "printed_page": null,
+    "segment_ids": [
+      "s27"
+    ],
+    "scope": "case-specific evidence limitation / reasoning rule",
+    "review_status": "reference_summary_not_expert_certified"
+  },
+  {
+    "id": "K13",
+    "title": "Operating outcome",
+    "statement": "Reported water delivery and a lower current display are evidence of reported short-term recovery, not independent flow/pressure or long-term tests.",
+    "source_url": null,
+    "printed_page": null,
+    "segment_ids": [
+      "s25",
+      "s26"
+    ],
+    "scope": "case-specific evidence limitation / reasoning rule",
+    "review_status": "reference_summary_not_expert_certified"
+  }
+]

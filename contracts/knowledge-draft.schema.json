@@ -1,0 +1,4 @@
+{
+ "$schema":"https://json-schema.org/draft/2020-12/schema", "title":"Evidence-linked draft schema", "type":"object", "required":["id","schema_version","status","query","claims"],
+ "properties":{"id":{"type":"string"},"schema_version":{"const":"1.0"},"status":{"const":"unreviewed_draft"},"query":{"type":"string"},"dataset_id":{"type":["string","null"]},"claims":{"type":"array","items":{"type":"object","required":["text","evidence_id","provenance","verification"],"properties":{"text":{"type":"string"},"evidence_id":{"type":"string"},"provenance":{"type":"string"},"start_s":{"type":["number","null"]},"end_s":{"type":["number","null"]},"verification":{"const":"not_verified"}}}}}
+}

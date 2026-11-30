@@ -1,0 +1,13 @@
+import {test} from 'node:test';import assert from 'node:assert/strict';import {spawn} from 'node:child_process';import fs from 'node:fs';import os from 'node:os';import path from 'node:path';
+for(const [i,invalid] of [false,true].entries())test(`pipeline retrieval and ${invalid?'invalid':'valid'} AI references`,async()=>{
+ const dir=fs.mkdtempSync(path.join(os.tmpdir(),'tattva-pipeline-test-'));const catalog=path.join(dir,'fixture','data','catalog');fs.mkdirSync(catalog,{recursive:true});fs.writeFileSync(path.join(catalog,'catalog.json'),JSON.stringify({catalog:[{id:'pump',title:'Pump motor',summary:'Capacitor wire'}]}));fs.writeFileSync(path.join(catalog,'annotations.jsonl'),JSON.stringify({id:'a1',dataset_id:'pump',value:'Loose capacitor wire',start_s:2,end_s:3})+'\n');fs.writeFileSync(path.join(catalog,'transcript-cues.jsonl'),'');const port=37780+i,base=`http://127.0.0.1:${port}`;
+ const child=spawn(process.execPath,['--import','./tests/mock-pipeline.mjs','server.mjs'],{env:{...process.env,HOST:'127.0.0.1',PORT:String(port),TATTVA_PIPELINE_DIR:path.join(dir,'runtime'),TATTVA_CATALOG_ROOT:path.join(dir,'fixture'),PRIVATE_DATA_ENABLED:'1',SARVAM_API_KEY:'mock',APP_MODE:'auto',MOCK_INVALID:invalid?'1':'0'},stdio:'ignore'});
+ try{let ready=false;for(let n=0;n<80;n++){try{ready=(await fetch(base+'/api/health')).ok;if(ready)break}catch{}await new Promise(r=>setTimeout(r,100))}assert.ok(ready);
+ const page=await fetch(base+'/pipeline/');assert.equal(page.status,200);
+ const result=await (await fetch(base+'/api/pipeline/search?q=capacitor%20wire')).json();assert.ok(result.evidence.length);assert.ok(result.evidence[0].id);
+ const post=async body=>fetch(base+'/api/pipeline/agent',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(body)});
+ const local=await(await post({query:'capacitor wire',mode:'local'})).json();assert.equal(local.status,'unreviewed_draft');assert.ok(local.claims[0].evidence_ids.length);
+ const live=await post({query:'capacitor wire',mode:'live',consent:true});const body=await live.json();if(invalid){assert.equal(live.status,502);assert.match(body.error,/invalid evidence/)}else{assert.equal(live.status,200);assert.equal(body.provider,'sarvam');assert.equal(body.claims[0].evidence_ids[0],body.evidence[0].id)}
+ const noKey=await fetch(base+'/api/pipeline/start',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({dataset:'pump',consent:true})});assert.equal(noKey.status,503);
+ }finally{child.kill();await new Promise(r=>{if(child.exitCode!==null)return r();child.once('exit',r);setTimeout(r,1500)});fs.rmSync(dir,{recursive:true,force:true})}
+});
