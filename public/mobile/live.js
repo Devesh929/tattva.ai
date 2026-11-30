@@ -1,0 +1,26 @@
+'use strict';
+const $=id=>document.getElementById(id),preview=$('preview'),status=$('status'),message=$('message');
+let socket=null,stream=null,context=null,worklet=null,source=null,frameTimer=null,speaking=false,ready=false,outputAudio=null,outputUrl=null;
+function bubble(label,text,kind=''){const item=document.createElement('div');item.className=kind==='visual'?'visual':'bubble '+kind;const name=document.createElement('small');name.textContent=label;const body=document.createElement('div');body.textContent=text;item.append(name,body);$('conversation').append(item);while($('conversation').children.length>30)$('conversation').firstElementChild.remove();}
+function stop(){ready=false;speaking=false;clearInterval(frameTimer);frameTimer=null;try{if(socket?.readyState===WebSocket.OPEN)socket.send(JSON.stringify({type:'stop'}));socket?.close();}catch{}socket=null;worklet?.disconnect();source?.disconnect();worklet=null;source=null;context?.close().catch(()=>{});context=null;stream?.getTracks().forEach(t=>t.stop());stream=null;preview.srcObject=null;if(outputAudio){outputAudio.pause();outputAudio=null}if(outputUrl){URL.revokeObjectURL(outputUrl);outputUrl=null}$('placeholder').hidden=false;$('indicator').hidden=true;$('start').disabled=false;$('stop').disabled=true;status.textContent='Ended';}
+function sendFrame(){if(!socket||socket.readyState!==WebSocket.OPEN||!preview.videoWidth)return;const canvas=document.createElement('canvas'),width=Math.min(640,preview.videoWidth);canvas.width=width;canvas.height=Math.round(width*preview.videoHeight/preview.videoWidth);canvas.getContext('2d').drawImage(preview,0,0,canvas.width,canvas.height);const data=canvas.toDataURL('image/jpeg',.6).split(',')[1];if(data.length<250000)socket.send(JSON.stringify({type:'frame',data}));}
+function onMessage(event){let data;try{data=JSON.parse(event.data)}catch{return}if(data.type==='status'){status.textContent=data.state==='listening'?'Listening':'Thinking';ready=data.state==='listening';if(data.state==='analysing')$('partial').textContent='';}
+ if(data.type==='partial')$('partial').textContent=data.text;
+ if(data.type==='transcript'){$('partial').textContent='';bubble('You',data.text);}
+ if(data.type==='visual')bubble('Visual context',data.description,'visual');
+ if(data.type==='assistant'){speaking=true;bubble('Tattva',data.text,'assistant');}
+ if(data.type==='audio'){try{const bytes=Uint8Array.from(atob(data.audio),c=>c.charCodeAt(0));if(outputUrl)URL.revokeObjectURL(outputUrl);outputUrl=URL.createObjectURL(new Blob([bytes],{type:data.mime}));outputAudio=new Audio(outputUrl);outputAudio.onended=()=>{speaking=false};outputAudio.onerror=()=>{speaking=false;message.textContent='Voice playback unavailable; the response is shown above.'};outputAudio.play().catch(()=>{speaking=false;message.textContent='Voice playback unavailable; the response is shown above.'})}catch{speaking=false;}}
+ if(data.type==='warning'){message.textContent=data.message;if(data.message.startsWith('Voice output'))speaking=false;}
+ if(data.type==='error'){message.textContent=data.message;speaking=false;}
+}
+async function start(){if(!$('consent').checked){message.textContent='Please confirm permission before starting.';return}$('start').disabled=true;message.textContent='Checking live services…';try{
+ const cap=await fetch('/api/live/capabilities').then(r=>r.json());if(!cap.available)throw Error('Set SARVAM_API_KEY and GEMINI_API_KEY on the local server and restart it.');
+ if(!navigator.mediaDevices?.getUserMedia||!window.AudioWorkletNode)throw Error('Camera and microphone require a secure browser context and AudioWorklet support.');
+ stream=await navigator.mediaDevices.getUserMedia({video:{facingMode:{ideal:'environment'}},audio:{echoCancellation:true,noiseSuppression:true,channelCount:1}});preview.srcObject=stream;await preview.play();$('placeholder').hidden=true;$('indicator').hidden=false;
+ context=new AudioContext();await context.audioWorklet.addModule('/mobile/pcm-worklet.js');await context.resume();source=context.createMediaStreamSource(stream);worklet=new AudioWorkletNode(context,'pcm-capture');const silent=context.createGain();silent.gain.value=0;source.connect(worklet);worklet.connect(silent);silent.connect(context.destination);
+ const scheme=location.protocol==='https:'?'wss:':'ws:';socket=new WebSocket(`${scheme}//${location.host}/api/live/session`);socket.binaryType='arraybuffer';
+ socket.onmessage=onMessage;socket.onclose=()=>{if(stream){stop();message.textContent='Session ended or the connection was lost.'}};socket.onerror=()=>{message.textContent='Live connection failed.'};
+ worklet.port.onmessage=e=>{if(socket?.readyState===WebSocket.OPEN&&ready&&!speaking&&socket.bufferedAmount<128000)socket.send(e.data)};
+ socket.onopen=()=>{socket.send(JSON.stringify({type:'start',consent:true}));sendFrame();frameTimer=setInterval(sendFrame,2000);$('stop').disabled=false;status.textContent='Connecting';message.textContent='Live session active. Microphone pauses during the assistant response.'};
+ }catch(e){stop();message.textContent=e.message||'Unable to start the live session.';}}
+$('start').addEventListener('click',start);$('stop').addEventListener('click',()=>{stop();message.textContent='Camera and microphone are off.'});window.addEventListener('pagehide',stop);

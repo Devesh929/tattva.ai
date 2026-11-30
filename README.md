@@ -25,6 +25,7 @@ Clone the repository, then run:
 ```bash
 git clone https://github.com/Devesh929/tattva.ai.git
 cd tattva.ai
+npm install
 npm start
 ```
 
@@ -34,6 +35,7 @@ Open **http://localhost:3000**. The application starts without provider credenti
 | --- | --- |
 | Studio and home | http://localhost:3000/ |
 | Worker capture | http://localhost:3000/mobile/ |
+| Live voice and camera | http://localhost:3000/mobile/live.html |
 | Interview workflow | http://localhost:3000/mobile/interview.html |
 | Data exchange | http://localhost:3000/marketplace/ |
 | Video and knowledge workflow | http://localhost:3000/pipeline/ |
@@ -77,6 +79,12 @@ The indexer defaults to one sampled frame every five seconds and 30-second audio
 The public repository includes marketplace collection templates. Source footage, private catalog records, generated indexes and API keys are not included. To use a private catalog, place authorized data in `private-reference/enterprise/` and set `PRIVATE_DATA_ENABLED=1`. Local uploads, indexes and the database are stored under `local-pipeline/`. Job status is held in server memory.
 
 For CLI indexing, resume options, usage estimates, and output formats, see [video_indexer/README.md](video_indexer/README.md).
+
+## Live voice and camera
+
+Open the worker capture page and select **Start a live conversation**. After consent, the browser streams microphone audio to the local server over WebSocket. The server forwards audio to Sarvam's real-time speech service. At the end of a spoken turn it sends a recent camera frame to Gemini, searches the local knowledge base, and provides the transcript, visual description and retrieved evidence to the Sarvam agent. The response is synthesized by Sarvam and played in the browser. Camera frames are sampled rather than continuously analyzed, and microphone input pauses while the agent is responding to avoid audio feedback.
+
+Live sessions require both provider keys, `APP_MODE=auto`, internet access, and a browser that supports camera, microphone and AudioWorklet. The browser requires a secure context: `localhost` works on the same device; a phone needs an appropriately configured HTTPS origin. Live WebSocket sessions are restricted to loopback in this local configuration. Audio and frames are sent to the respective providers, and visual descriptions and retrieved evidence may be sent to Sarvam. Session context is kept in memory and is discarded when the connection closes. Provider latency, transcription accuracy and visual interpretation can vary; observations are not verified facts.
 
 ## Android
 

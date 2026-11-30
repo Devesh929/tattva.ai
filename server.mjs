@@ -4,6 +4,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { randomUUID } from 'node:crypto';
 import { createPipeline } from './pipeline.mjs';
+import { attachLive } from './live-session.mjs';
 const root = path.dirname(fileURLToPath(import.meta.url));
 if (fs.existsSync(path.join(root, '.env')))
     process.loadEnvFile(path.join(root, '.env'));
@@ -192,6 +193,7 @@ async function handler(req, res) {
         check(sameOrigin(req), 'Cross-origin request denied.', 403);
         if (req.method === 'GET' && route === '/api/capabilities')
             return json(res, 200, { live, hasVideo, hasSourceContext: !data['video-analysis'].source.illustrative, models: { stt: sttModel, llm: llmModel, tts: ttsModel }, callsRemaining: Math.max(0, maxCalls - calls) });
+        if (req.method === 'GET' && route === '/api/live/capabilities') return json(res,200,{available:live && Boolean(env.GEMINI_API_KEY?.trim()),speech:live,vision:Boolean(env.GEMINI_API_KEY?.trim())});
         if (req.method === 'GET' && route === '/api/catalog') return json(res, 200, getCatalog());
         if (route.startsWith('/api/pipeline/')) {
             check(['127.0.0.1','::1','::ffff:127.0.0.1'].includes(req.socket.remoteAddress), 'Pipeline is available only on this computer.', 403);
@@ -299,6 +301,7 @@ async function handler(req, res) {
 }
 const server = http.createServer((req, res) => handler(req, res).catch(e => { if (res.headersSent)
     return res.destroy(); json(res, e.status || 500, { error: e.status ? e.message : 'Unexpected server error.' }); }));
+attachLive(server,{env,sarvam,live,models:{llm:llmModel,tts:ttsModel},pipeline});
 server.requestTimeout = 65000;
 server.headersTimeout = 10000;
 server.listen(port, host, () => console.log(`Tattva AI: http://${host === '0.0.0.0' ? 'localhost' : host}:${port} | ${live ? 'Sarvam configured (not yet authenticated)' : 'key-free local evaluation'}`));
